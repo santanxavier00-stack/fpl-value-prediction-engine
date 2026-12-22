@@ -1,468 +1,470 @@
 element,predicted_points,method,model_mae,web_name,team_name,position,price_m,total_points,form
-15,9.05,hist_gradient_boosting,1.78,Ødegaard,Arsenal,MID,6.6,75,5.0
-124,8.18,hist_gradient_boosting,1.78,Groß,Brighton,MID,6.3,92,4.4
-127,7.09,hist_gradient_boosting,1.78,Gomez,Brighton,MID,5.0,73,4.4
-40,7.08,hist_gradient_boosting,1.78,Rogers,Chelsea,MID,8.0,74,4.4
-223,7.08,hist_gradient_boosting,1.78,Mateta,Crystal Palace,FWD,6.4,36,6.6
-411,6.42,hist_gradient_boosting,1.78,Haaland,Man City,FWD,15.8,101,6.2
-166,6.42,hist_gradient_boosting,1.78,N.Jackson,Aston Villa,FWD,7.1,81,5.4
-368,6.25,hist_gradient_boosting,1.78,Szoboszlai,Liverpool,MID,6.9,55,5.2
-279,5.8,hist_gradient_boosting,1.78,Ajayi,Hull City,DEF,4.2,72,6.0
-154,5.51,hist_gradient_boosting,1.78,Palmer,Chelsea,MID,9.5,65,3.6
-572,5.41,hist_gradient_boosting,1.78,Tzolakis,Hull City,GK,4.7,84,7.0
-362,5.39,hist_gradient_boosting,1.78,Jacquet,Liverpool,DEF,5.2,67,4.6
-449,5.37,hist_gradient_boosting,1.78,Hall,Newcastle,DEF,5.2,71,5.0
-452,5.32,hist_gradient_boosting,1.78,Bruno G.,Arsenal,MID,6.7,46,3.6
-504,5.16,hist_gradient_boosting,1.78,Vuskovic,Brighton,DEF,5.5,89,3.8
-385,5.05,hist_gradient_boosting,1.78,Trafford,Leeds,GK,5.2,77,4.6
-334,4.92,hist_gradient_boosting,1.78,Muharemović,Leeds,DEF,5.4,79,4.6
-481,4.89,hist_gradient_boosting,1.78,Anderson,Man City,MID,6.2,53,4.8
-567,4.71,hist_gradient_boosting,1.78,Horníček,Newcastle,GK,5.0,52,4.4
-53,4.7,hist_gradient_boosting,1.78,Manzambi,Aston Villa,MID,6.3,64,4.8
-445,4.64,hist_gradient_boosting,1.78,Thiaw,Newcastle,DEF,4.9,48,6.0
-338,4.62,hist_gradient_boosting,1.78,Ampadu,Leeds,MID,5.3,55,4.8
-586,4.61,hist_gradient_boosting,1.78,Mendy,Hull City,DEF,4.1,61,5.4
-45,4.61,hist_gradient_boosting,1.78,McGinn,Aston Villa,MID,5.4,56,2.4
-105,4.61,hist_gradient_boosting,1.78,Anthony,Brentford,MID,5.9,54,5.4
-167,4.55,hist_gradient_boosting,1.78,Delap,Nott'm Forest,FWD,5.3,46,3.2
-149,4.54,hist_gradient_boosting,1.78,Colwill,Chelsea,DEF,4.8,38,3.6
-156,4.53,hist_gradient_boosting,1.78,Neto,Chelsea,MID,6.5,71,6.0
-26,4.48,hist_gradient_boosting,1.78,Havertz,Arsenal,FWD,7.4,57,4.4
-483,4.45,hist_gradient_boosting,1.78,Ndoye,Nott'm Forest,MID,5.4,45,3.2
-366,4.42,hist_gradient_boosting,1.78,Wirtz,Liverpool,MID,8.1,82,7.2
-553,4.35,hist_gradient_boosting,1.78,Isidor,Sunderland,FWD,5.3,42,4.6
-67,4.32,hist_gradient_boosting,1.78,Rayan,Bournemouth,MID,6.3,42,2.4
-95,4.3,hist_gradient_boosting,1.78,O.Dango,Brentford,MID,6.3,61,7.0
-330,4.27,hist_gradient_boosting,1.78,Bogle,Leeds,DEF,4.9,75,3.4
-277,4.26,hist_gradient_boosting,1.78,Egan,Hull City,DEF,3.9,53,3.0
-427,4.25,hist_gradient_boosting,1.78,Mbeumo,Man Utd,MID,7.6,60,2.8
-539,4.24,hist_gradient_boosting,1.78,O'Nien,Sunderland,DEF,3.9,48,5.6
-613,4.23,hist_gradient_boosting,1.78,Ahoka,Sunderland,MID,4.4,25,4.0
-346,4.22,hist_gradient_boosting,1.78,Calvert-Lewin,Leeds,FWD,6.4,72,6.6
-52,4.22,hist_gradient_boosting,1.78,Alysson,Aston Villa,MID,5.0,58,6.0
-86,4.18,hist_gradient_boosting,1.78,Lewis-Potter,Brentford,MID,5.6,71,6.4
-82,4.18,hist_gradient_boosting,1.78,Kelleher,Brentford,GK,5.0,67,6.4
-332,4.15,hist_gradient_boosting,1.78,Justin,Leeds,DEF,4.6,68,3.4
-54,4.03,hist_gradient_boosting,1.78,Gomes,Aston Villa,MID,5.5,40,5.4
-238,3.99,hist_gradient_boosting,1.78,Grealish,Everton,MID,6.5,19,1.8
-358,3.94,hist_gradient_boosting,1.78,Kerkez,Liverpool,DEF,5.2,43,3.6
-5,3.94,hist_gradient_boosting,1.78,J.Timber,Arsenal,DEF,6.5,24,2.0
-379,3.91,hist_gradient_boosting,1.78,Isak,Liverpool,FWD,9.3,74,2.6
-68,3.9,hist_gradient_boosting,1.78,Tavernier,Bournemouth,MID,6.9,81,4.6
-88,3.88,hist_gradient_boosting,1.78,Kayode,Brentford,DEF,4.5,59,5.0
-155,3.88,hist_gradient_boosting,1.78,Enzo,Man City,MID,6.8,48,5.0
-400,3.86,hist_gradient_boosting,1.78,Doku,Man City,MID,7.4,41,3.2
-512,3.85,hist_gradient_boosting,1.78,Kudus,Spurs,MID,6.5,46,3.6
-453,3.84,hist_gradient_boosting,1.78,Barnes,Newcastle,MID,6.5,80,7.2
-36,3.84,hist_gradient_boosting,1.78,Maatsen,Aston Villa,DEF,4.4,29,3.2
-597,3.83,hist_gradient_boosting,1.78,Suzuki,Aston Villa,GK,5.1,48,3.4
-316,3.79,hist_gradient_boosting,1.78,Emersonn,Ipswich Town,FWD,5.3,45,2.2
-397,3.77,hist_gradient_boosting,1.78,Semenyo,Man City,MID,8.1,42,1.0
-1,3.74,hist_gradient_boosting,1.78,Raya,Arsenal,GK,6.2,70,2.0
-47,3.7,hist_gradient_boosting,1.78,Kamara,Aston Villa,MID,5.0,46,2.4
-109,3.7,hist_gradient_boosting,1.78,Verbruggen,Brighton,GK,4.9,82,5.0
-598,3.67,hist_gradient_boosting,1.78,Elvedi,Leeds,DEF,4.5,53,5.4
-4,3.65,hist_gradient_boosting,1.78,Gabriel,Arsenal,DEF,8.3,82,3.2
-650,3.63,hist_gradient_boosting,1.78,Affengruber,Fulham,DEF,4.4,42,2.0
-249,3.55,hist_gradient_boosting,1.78,Barry,Everton,FWD,5.7,74,3.8
-533,3.55,hist_gradient_boosting,1.78,Mukiele,Sunderland,DEF,5.3,53,4.8
-401,3.53,hist_gradient_boosting,1.78,Marmoush,Spurs,FWD,7.0,34,2.0
-157,3.52,hist_gradient_boosting,1.78,Estêvão,Chelsea,MID,6.3,30,4.0
-210,3.49,hist_gradient_boosting,1.78,Wharton,Crystal Palace,MID,5.3,45,3.2
-41,3.48,hist_gradient_boosting,1.78,Buendía,Aston Villa,MID,5.7,42,2.6
-642,3.47,hist_gradient_boosting,1.78,Thomas,Hull City,MID,5.5,29,3.2
-526,3.46,hist_gradient_boosting,1.78,Solanke,Spurs,FWD,5.8,35,2.6
-566,3.45,hist_gradient_boosting,1.78,Silva,Bournemouth,DEF,5.2,64,4.8
-239,3.43,hist_gradient_boosting,1.78,Garner,Everton,MID,6.0,42,3.4
-389,3.39,hist_gradient_boosting,1.78,Matheus N.,Man City,DEF,5.9,34,2.4
-558,3.39,hist_gradient_boosting,1.78,Schlager,Nott'm Forest,MID,4.9,48,3.4
-295,3.36,hist_gradient_boosting,1.78,McBurnie,Hull City,FWD,5.6,73,7.0
-536,3.36,hist_gradient_boosting,1.78,Reinildo,Sunderland,DEF,4.4,41,3.8
-579,3.35,hist_gradient_boosting,1.78,Araujo,Liverpool,DEF,5.5,63,3.8
-185,3.34,hist_gradient_boosting,1.78,Sakamoto,Coventry City,MID,4.8,30,3.2
-350,3.32,hist_gradient_boosting,1.78,A.Becker,Liverpool,GK,5.5,63,4.2
-16,3.28,hist_gradient_boosting,1.78,Madueke,Arsenal,MID,6.2,39,3.4
-345,3.26,hist_gradient_boosting,1.78,Tanaka,Leeds,MID,4.9,38,2.2
-232,3.23,hist_gradient_boosting,1.78,O'Brien,Everton,DEF,4.8,29,3.2
-377,3.2,hist_gradient_boosting,1.78,Munoz,Liverpool,MID,6.4,43,3.2
-503,3.15,hist_gradient_boosting,1.78,Van de Ven,Spurs,DEF,5.0,41,2.0
-282,3.15,hist_gradient_boosting,1.78,Giles,Hull City,DEF,4.0,49,3.6
-14,3.15,hist_gradient_boosting,1.78,Eze,Arsenal,MID,6.2,34,5.0
-115,3.15,hist_gradient_boosting,1.78,De Cuyper,Brighton,DEF,5.7,91,3.2
-79,3.15,hist_gradient_boosting,1.78,Evanilson,Bournemouth,FWD,6.7,80,3.8
-549,3.13,hist_gradient_boosting,1.78,Talbi,Sunderland,MID,5.2,17,2.2
-457,3.11,hist_gradient_boosting,1.78,J.Murphy,Newcastle,MID,5.9,36,3.0
-388,3.11,hist_gradient_boosting,1.78,Guéhi,Man City,DEF,5.9,53,3.2
-529,3.1,hist_gradient_boosting,1.78,Roefs,Sunderland,GK,4.8,57,4.8
-28,3.09,hist_gradient_boosting,1.78,Martinez,Chelsea,GK,4.9,32,2.4
-138,3.09,hist_gradient_boosting,1.78,Kostoulas,Brighton,FWD,5.4,59,2.4
-96,3.08,hist_gradient_boosting,1.78,Damsgaard,Brentford,MID,5.2,32,2.6
-583,3.08,hist_gradient_boosting,1.78,Chavarria,Chelsea,DEF,4.9,23,2.0
-448,3.07,hist_gradient_boosting,1.78,Burn,Newcastle,DEF,4.8,33,4.0
-331,3.07,hist_gradient_boosting,1.78,Gudmundsson,Leeds,DEF,4.5,50,4.4
-426,3.06,hist_gradient_boosting,1.78,B.Fernandes,Man Utd,MID,11.7,71,5.2
-534,3.06,hist_gradient_boosting,1.78,Hume,Sunderland,DEF,4.1,54,5.4
-639,3.04,hist_gradient_boosting,1.78,Andrés,Brighton,MID,5.5,30,2.0
-237,3.03,hist_gradient_boosting,1.78,Ndiaye,Man City,MID,5.6,53,3.2
-627,3.02,hist_gradient_boosting,1.78,Barcola,Liverpool,MID,8.0,37,2.4
-161,3.02,hist_gradient_boosting,1.78,Lavia,Chelsea,MID,5.0,37,2.8
-455,3.0,hist_gradient_boosting,1.78,Tonali,Spurs,MID,5.2,42,1.6
-398,2.98,hist_gradient_boosting,1.78,Foden,Man City,MID,6.8,25,0.8
-230,2.98,hist_gradient_boosting,1.78,Branthwaite,Everton,DEF,5.5,61,3.6
-271,2.97,hist_gradient_boosting,1.78,Muniz,Fulham,FWD,5.3,42,5.8
-98,2.95,hist_gradient_boosting,1.78,Janelt,Brentford,MID,5.0,57,4.0
-591,2.95,hist_gradient_boosting,1.78,Enciso,Ipswich Town,MID,5.5,51,2.6
-391,2.94,hist_gradient_boosting,1.78,Gvardiol,Man City,DEF,5.5,61,3.4
-472,2.94,hist_gradient_boosting,1.78,Murillo,Nott'm Forest,DEF,5.5,53,3.6
-454,2.94,hist_gradient_boosting,1.78,Elanga,Newcastle,MID,6.0,34,2.4
-280,2.92,hist_gradient_boosting,1.78,Coyle,Hull City,DEF,4.0,40,3.0
-211,2.91,hist_gradient_boosting,1.78,Yeremy,Crystal Palace,MID,5.5,58,6.0
-372,2.9,hist_gradient_boosting,1.78,Mac Allister,Liverpool,MID,5.4,37,2.0
-8,2.89,hist_gradient_boosting,1.78,Calafiori,Arsenal,DEF,5.6,65,1.6
-125,2.88,hist_gradient_boosting,1.78,Georginio,Brighton,FWD,5.2,22,1.6
-226,2.88,hist_gradient_boosting,1.78,Pickford,Everton,GK,5.5,47,1.6
-300,2.88,hist_gradient_boosting,1.78,Walton,Ipswich Town,GK,4.4,22,2.0
-85,2.88,hist_gradient_boosting,1.78,Van den Berg,Brentford,DEF,4.9,39,5.0
-328,2.84,hist_gradient_boosting,1.78,Struijk,Brighton,DEF,4.9,20,3.0
-198,2.83,hist_gradient_boosting,1.78,Henderson,Crystal Palace,GK,4.9,22,2.4
-236,2.82,hist_gradient_boosting,1.78,Dewsbury-Hall,Everton,MID,6.7,71,4.2
-246,2.78,hist_gradient_boosting,1.78,Röhl,Everton,MID,4.9,27,2.4
-151,2.78,hist_gradient_boosting,1.78,Acheampong,Chelsea,DEF,4.5,39,3.0
-60,2.78,hist_gradient_boosting,1.78,Hill,Bournemouth,DEF,5.9,77,7.0
-638,2.76,hist_gradient_boosting,1.78,Norton-Cuffy,Hull City,DEF,3.9,14,1.8
-459,2.76,hist_gradient_boosting,1.78,L.Miley,Newcastle,MID,5.5,28,2.4
-589,2.76,hist_gradient_boosting,1.78,Gourna-Douath,Hull City,MID,4.9,24,3.8
-159,2.75,hist_gradient_boosting,1.78,Caicedo,Chelsea,MID,5.3,39,5.0
-631,2.75,hist_gradient_boosting,1.78,Mbaye,Aston Villa,MID,6.0,26,3.2
-315,2.75,hist_gradient_boosting,1.78,Fatawu,Ipswich Town,MID,5.4,25,1.6
-356,2.75,hist_gradient_boosting,1.78,Virgil,Liverpool,DEF,6.5,56,2.6
-557,2.72,hist_gradient_boosting,1.78,Tzolis,Arsenal,MID,6.0,34,2.4
-231,2.7,hist_gradient_boosting,1.78,Keane,Everton,DEF,4.6,8,1.0
-384,2.7,hist_gradient_boosting,1.78,Donnarumma,Man City,GK,5.4,46,2.6
-474,2.69,hist_gradient_boosting,1.78,Jair Cunha,Nott'm Forest,DEF,4.4,38,2.6
-129,2.68,hist_gradient_boosting,1.78,Ayari,Brighton,MID,5.3,56,2.0
-13,2.67,hist_gradient_boosting,1.78,Rice,Arsenal,MID,7.4,63,2.6
-647,2.67,hist_gradient_boosting,1.78,Osorio,Crystal Palace,MID,5.4,28,4.2
-339,2.65,hist_gradient_boosting,1.78,Longstaff,Leeds,MID,4.8,33,5.2
-399,2.61,hist_gradient_boosting,1.78,Cherki,Man City,MID,7.5,57,0.6
-618,2.61,hist_gradient_boosting,1.78,Goretzka,Aston Villa,MID,5.9,17,1.2
-565,2.61,hist_gradient_boosting,1.78,M.Sangaré,Brentford,MID,5.2,45,2.6
-601,2.59,hist_gradient_boosting,1.78,Williams-Barnett,Spurs,MID,4.4,22,4.0
-201,2.59,hist_gradient_boosting,1.78,Muñoz,Nott'm Forest,DEF,5.2,32,3.0
-571,2.59,hist_gradient_boosting,1.78,Florentino,Ipswich Town,MID,4.8,34,2.8
-241,2.58,hist_gradient_boosting,1.78,McNeil,Crystal Palace,MID,5.2,17,1.4
-247,2.57,hist_gradient_boosting,1.78,Hackney,Everton,MID,5.2,25,2.2
-580,2.53,hist_gradient_boosting,1.78,Charles,Fulham,MID,4.9,42,3.4
-289,2.49,hist_gradient_boosting,1.78,Crooks,Hull City,MID,4.3,20,2.8
-304,2.48,hist_gradient_boosting,1.78,O'Shea,Ipswich Town,DEF,3.9,39,2.2
-17,2.47,hist_gradient_boosting,1.78,Merino,Arsenal,MID,5.6,19,1.6
-153,2.45,hist_gradient_boosting,1.78,Disasi,Crystal Palace,DEF,4.4,22,2.4
-496,2.44,hist_gradient_boosting,1.78,Kinsky,Spurs,GK,4.5,59,3.8
-501,2.44,hist_gradient_boosting,1.78,Danso,Sunderland,DEF,5.0,12,2.2
-548,2.43,hist_gradient_boosting,1.78,Rigg,Sunderland,MID,4.7,18,2.0
-499,2.42,hist_gradient_boosting,1.78,Pedro Porro,Spurs,DEF,5.3,30,2.8
-336,2.41,hist_gradient_boosting,1.78,Okafor,Leeds,MID,5.7,49,4.2
-43,2.41,hist_gradient_boosting,1.78,Tielemans,Man Utd,MID,5.6,46,3.0
-387,2.39,hist_gradient_boosting,1.78,O'Reilly,Man City,DEF,6.2,30,3.0
-489,2.38,hist_gradient_boosting,1.78,Yates,Nott'm Forest,MID,4.3,18,3.0
-616,2.37,hist_gradient_boosting,1.78,Bouaddi,Man City,MID,5.5,19,2.8
-70,2.33,hist_gradient_boosting,1.78,Kluivert,Bournemouth,MID,5.9,50,3.8
-290,2.33,hist_gradient_boosting,1.78,Slater,Hull City,MID,4.5,48,4.8
-491,2.32,hist_gradient_boosting,1.78,Igor Jesus,Nott'm Forest,FWD,5.6,23,2.2
-6,2.32,hist_gradient_boosting,1.78,Saliba,Arsenal,DEF,5.9,5,1.0
-245,2.29,hist_gradient_boosting,1.78,Dibling,Everton,MID,5.3,18,2.6
-188,2.28,hist_gradient_boosting,1.78,Torp,Coventry City,MID,5.2,26,2.8
-545,2.28,hist_gradient_boosting,1.78,Sadiki,Sunderland,MID,4.8,38,2.6
-467,2.27,hist_gradient_boosting,1.78,Sels,Nott'm Forest,GK,4.9,36,2.6
-10,2.27,hist_gradient_boosting,1.78,White,Arsenal,DEF,5.2,52,2.0
-630,2.26,hist_gradient_boosting,1.78,Harwood-Bellis,Aston Villa,DEF,4.5,16,3.2
-592,2.25,hist_gradient_boosting,1.78,Ouattara,Ipswich Town,DEF,4.0,35,1.2
-267,2.21,hist_gradient_boosting,1.78,Lukić,Ipswich Town,MID,4.9,26,2.2
-522,2.2,hist_gradient_boosting,1.78,Gray,Spurs,MID,4.9,37,2.6
-37,2.2,hist_gradient_boosting,1.78,Lindelöf,Aston Villa,DEF,4.5,32,1.2
-261,2.2,hist_gradient_boosting,1.78,Iwobi,Fulham,MID,5.4,48,1.6
-31,2.19,hist_gradient_boosting,1.78,Konsa,Arsenal,DEF,4.6,62,1.0
-393,2.16,hist_gradient_boosting,1.78,Khusanov,Man City,DEF,5.3,32,2.8
-516,2.16,hist_gradient_boosting,1.78,Bentancur,Spurs,MID,5.4,21,1.4
-34,2.14,hist_gradient_boosting,1.78,Pau,Aston Villa,DEF,4.4,24,2.8
-456,2.14,hist_gradient_boosting,1.78,J.Ramsey,Newcastle,MID,4.8,18,2.4
-233,2.12,hist_gradient_boosting,1.78,Mykolenko,Everton,DEF,4.5,49,1.4
-64,2.08,hist_gradient_boosting,1.78,Smith,Bournemouth,DEF,4.5,39,3.2
-265,2.07,hist_gradient_boosting,1.78,Berge,Fulham,MID,4.8,37,2.4
-123,2.07,hist_gradient_boosting,1.78,Hinshelwood,Brighton,MID,5.8,32,1.4
-440,2.06,hist_gradient_boosting,1.78,Zirkzee,Man Utd,FWD,5.3,17,1.6
-9,2.05,hist_gradient_boosting,1.78,Hincapie,Arsenal,DEF,5.2,10,1.0
-203,2.04,hist_gradient_boosting,1.78,Canvot,Crystal Palace,DEF,4.7,23,1.6
-423,2.02,hist_gradient_boosting,1.78,Shaw,Man Utd,DEF,4.2,21,1.8
-619,2.0,hist_gradient_boosting,1.78,Palacios,Ipswich Town,MID,5.0,34,1.4
-460,2.0,hist_gradient_boosting,1.78,Willock,Newcastle,MID,5.0,46,3.2
-136,2.0,hist_gradient_boosting,1.78,Welbeck,Chelsea,FWD,5.7,15,1.2
-465,1.99,hist_gradient_boosting,1.78,Osula,Newcastle,FWD,5.8,29,2.2
-515,1.99,hist_gradient_boosting,1.78,Maddison,Spurs,MID,6.2,36,4.4
-73,1.99,hist_gradient_boosting,1.78,Adams,Bournemouth,MID,5.0,41,3.0
-113,1.98,hist_gradient_boosting,1.78,F.Kadıoğlu,Brighton,DEF,4.3,49,4.0
-69,1.98,hist_gradient_boosting,1.78,Scott,Bournemouth,MID,5.9,40,2.0
-416,1.97,hist_gradient_boosting,1.78,De Ligt,Man Utd,DEF,4.9,7,1.4
-119,1.97,hist_gradient_boosting,1.78,Costinha,Brighton,DEF,4.5,30,2.2
-183,1.97,hist_gradient_boosting,1.78,Rudoni,Coventry City,MID,5.1,71,6.4
-268,1.96,hist_gradient_boosting,1.78,King,Fulham,MID,5.2,50,2.2
-634,1.96,hist_gradient_boosting,1.78,Fernandez-Pardo,Newcastle,FWD,5.8,22,2.8
-655,1.96,hist_gradient_boosting,1.78,Gboho,Coventry City,MID,5.5,18,1.6
-61,1.95,hist_gradient_boosting,1.78,Truffert,Bournemouth,DEF,5.4,46,2.6
-464,1.95,hist_gradient_boosting,1.78,Wissa,Newcastle,FWD,5.7,25,0.6
-222,1.94,hist_gradient_boosting,1.78,Strand Larsen,Crystal Palace,FWD,5.9,40,3.4
-551,1.94,hist_gradient_boosting,1.78,N.Angulo,Sunderland,MID,4.9,27,1.0
-260,1.91,hist_gradient_boosting,1.78,Wilson,Leeds,MID,6.1,21,1.8
-581,1.91,hist_gradient_boosting,1.78,Diomande,Nott'm Forest,DEF,5.3,21,2.2
-347,1.9,hist_gradient_boosting,1.78,Nmecha,Leeds,FWD,5.2,20,1.4
-244,1.9,hist_gradient_boosting,1.78,Armstrong,Everton,MID,5.0,34,1.2
-576,1.9,hist_gradient_boosting,1.78,Stroud,Hull City,MID,4.9,24,1.6
-335,1.89,hist_gradient_boosting,1.78,Stach,Leeds,MID,5.9,37,0.8
-417,1.89,hist_gradient_boosting,1.78,Dalot,Man Utd,DEF,4.7,23,1.4
-106,1.88,hist_gradient_boosting,1.78,Thiago,Brentford,FWD,7.7,41,2.2
-194,1.87,hist_gradient_boosting,1.78,Thomas-Asante,Coventry City,FWD,5.0,45,4.4
-57,1.87,hist_gradient_boosting,1.78,Petrović,Bournemouth,GK,4.5,47,3.4
-173,1.86,hist_gradient_boosting,1.78,Thomas,Coventry City,DEF,3.9,46,2.8
-420,1.86,hist_gradient_boosting,1.78,Yoro,Man Utd,DEF,4.8,12,-0.2
-486,1.86,hist_gradient_boosting,1.78,McAtee,Nott'm Forest,MID,5.5,35,1.6
-405,1.85,hist_gradient_boosting,1.78,N.Gonzalez,Newcastle,MID,5.5,31,1.4
-7,1.81,hist_gradient_boosting,1.78,Lewis-Skelly,Arsenal,MID,5.2,18,1.0
-656,1.81,hist_gradient_boosting,1.78,Mfuni,Coventry City,DEF,4.0,34,3.0
-112,1.8,hist_gradient_boosting,1.78,Van Hecke,Spurs,DEF,5.3,72,3.0
-91,1.8,hist_gradient_boosting,1.78,Pinnock,Coventry City,DEF,4.5,39,2.2
-640,1.79,hist_gradient_boosting,1.78,Flemming,Ipswich Town,FWD,5.4,20,1.2
-415,1.79,hist_gradient_boosting,1.78,Dorgu,Man Utd,MID,5.7,27,1.2
-390,1.78,hist_gradient_boosting,1.78,Rúben,Man City,DEF,5.5,34,1.2
-635,1.78,hist_gradient_boosting,1.78,Larsson,Fulham,MID,5.0,17,1.8
-207,1.75,hist_gradient_boosting,1.78,Mingueza,Crystal Palace,DEF,4.2,11,1.6
-202,1.74,hist_gradient_boosting,1.78,Richards,Crystal Palace,DEF,4.8,38,2.2
-101,1.73,hist_gradient_boosting,1.78,Henderson,Chelsea,MID,4.9,32,1.0
-644,1.73,hist_gradient_boosting,1.78,Timber,Crystal Palace,MID,4.9,26,1.6
-600,1.73,hist_gradient_boosting,1.78,Osman,Brighton,MID,4.9,5,0.4
-588,1.71,hist_gradient_boosting,1.78,Khalaili,Crystal Palace,DEF,4.9,25,0.4
-170,1.7,hist_gradient_boosting,1.78,Emegha,Chelsea,FWD,4.9,28,5.4
-286,1.7,hist_gradient_boosting,1.78,Belloumi,Hull City,MID,5.1,68,4.0
-32,1.7,hist_gradient_boosting,1.78,Cash,Aston Villa,DEF,4.3,24,1.2
-75,1.7,hist_gradient_boosting,1.78,Christie,Bournemouth,MID,5.0,28,1.2
-562,1.68,hist_gradient_boosting,1.78,Maeda,Ipswich Town,MID,5.1,23,0.4
-254,1.68,hist_gradient_boosting,1.78,Robinson,Fulham,DEF,4.3,43,2.2
-313,1.67,hist_gradient_boosting,1.78,Clarke,Ipswich Town,MID,5.2,34,1.6
-250,1.67,hist_gradient_boosting,1.78,Leno,Fulham,GK,4.5,47,1.6
-102,1.67,hist_gradient_boosting,1.78,Yarmoliuk,Brentford,MID,4.6,24,1.6
-490,1.66,hist_gradient_boosting,1.78,Wood,Nott'm Forest,FWD,5.6,13,1.0
-458,1.65,hist_gradient_boosting,1.78,Joelinton,Newcastle,MID,5.4,13,1.4
-542,1.63,hist_gradient_boosting,1.78,E.Le Fée,Sunderland,MID,5.6,50,0.8
-498,1.62,hist_gradient_boosting,1.78,Senesi,Spurs,DEF,5.6,14,1.8
-152,1.61,hist_gradient_boosting,1.78,Palestra,Chelsea,DEF,5.2,18,1.6
-269,1.6,hist_gradient_boosting,1.78,Sessegnon,Fulham,DEF,4.3,14,1.0
-77,1.6,hist_gradient_boosting,1.78,Adli,Bournemouth,MID,4.8,16,1.0
-525,1.6,hist_gradient_boosting,1.78,Fernandes,Spurs,MID,5.6,31,1.4
-418,1.59,hist_gradient_boosting,1.78,Maguire,Man Utd,DEF,4.5,21,1.0
-381,1.59,hist_gradient_boosting,1.78,Koumas,Liverpool,MID,4.9,14,1.0
-584,1.58,hist_gradient_boosting,1.78,Hamer,Coventry City,MID,5.2,11,1.0
-74,1.57,hist_gradient_boosting,1.78,Brooks,Bournemouth,MID,4.9,8,0.8
-214,1.55,hist_gradient_boosting,1.78,Kamada,Crystal Palace,MID,5.0,49,2.6
-450,1.55,hist_gradient_boosting,1.78,Livramento,Newcastle,DEF,4.8,14,2.0
-471,1.54,hist_gradient_boosting,1.78,Milenković,Nott'm Forest,DEF,5.4,16,0.4
-375,1.53,hist_gradient_boosting,1.78,Nyoni,Liverpool,MID,4.8,16,1.6
-108,1.53,hist_gradient_boosting,1.78,Wilson,Brentford,FWD,5.3,20,2.8
-431,1.52,hist_gradient_boosting,1.78,Amad,Man Utd,MID,5.7,13,0.8
-430,1.51,hist_gradient_boosting,1.78,Mount,Man Utd,MID,5.4,14,1.6
-78,1.49,hist_gradient_boosting,1.78,Kroupi.Jr,Bournemouth,MID,7.3,12,1.2
-256,1.49,hist_gradient_boosting,1.78,Tete,Fulham,DEF,4.4,24,4.0
-432,1.46,hist_gradient_boosting,1.78,Mainoo,Man Utd,MID,5.5,42,2.4
-263,1.46,hist_gradient_boosting,1.78,Kevin,Fulham,MID,5.1,9,0.8
-337,1.44,hist_gradient_boosting,1.78,Aaronson,Leeds,MID,5.1,22,2.0
-305,1.44,hist_gradient_boosting,1.78,Davis,Ipswich Town,DEF,4.0,41,2.6
-257,1.44,hist_gradient_boosting,1.78,Bassey,Fulham,DEF,4.5,42,1.2
-343,1.43,hist_gradient_boosting,1.78,James,Leeds,MID,4.9,6,0.2
-184,1.42,hist_gradient_boosting,1.78,Grimes,Coventry City,MID,4.7,26,1.4
-242,1.42,hist_gradient_boosting,1.78,George,Everton,MID,5.5,35,1.0
-318,1.4,hist_gradient_boosting,1.78,Philogene,Ipswich Town,MID,5.4,11,0.4
-367,1.4,hist_gradient_boosting,1.78,Gakpo,Liverpool,MID,7.0,43,0.6
-569,1.39,hist_gradient_boosting,1.78,Gonzalo,Fulham,FWD,5.6,28,0.8
-122,1.37,hist_gradient_boosting,1.78,Minteh,Brighton,MID,5.8,4,0.6
-204,1.36,hist_gradient_boosting,1.78,Mitchell,Crystal Palace,DEF,4.2,36,0.6
-599,1.36,hist_gradient_boosting,1.78,Cherif,Coventry City,FWD,5.0,24,1.2
-104,1.34,hist_gradient_boosting,1.78,Onyeka,Coventry City,MID,4.7,16,0.8
-186,1.33,hist_gradient_boosting,1.78,Mason-Clark,Coventry City,MID,5.2,13,0.6
-42,1.33,hist_gradient_boosting,1.78,Guessand,Crystal Palace,MID,5.3,7,1.0
-369,1.33,hist_gradient_boosting,1.78,Ngumoha,Liverpool,MID,5.7,27,3.6
-130,1.32,hist_gradient_boosting,1.78,Wieffer,Brighton,DEF,4.8,12,0.8
-209,1.32,hist_gradient_boosting,1.78,Johnson,Everton,MID,5.7,18,0.6
-422,1.32,hist_gradient_boosting,1.78,Mazraoui,Man Utd,DEF,4.3,10,0.2
-97,1.32,hist_gradient_boosting,1.78,Jensen,Brentford,MID,5.4,22,1.6
-617,1.31,hist_gradient_boosting,1.78,Cho,Hull City,MID,5.0,18,1.2
-520,1.31,hist_gradient_boosting,1.78,Bergvall,Spurs,MID,5.3,15,1.8
-428,1.31,hist_gradient_boosting,1.78,Cunha,Man Utd,MID,7.8,62,3.4
-114,1.29,hist_gradient_boosting,1.78,Boscagli,Brighton,DEF,4.5,53,1.8
-120,1.28,hist_gradient_boosting,1.78,Svoboda,Brighton,DEF,5.0,5,0.6
-213,1.28,hist_gradient_boosting,1.78,Lerma,Crystal Palace,MID,4.8,22,1.6
-258,1.27,hist_gradient_boosting,1.78,Castagne,Fulham,DEF,4.5,47,0.6
-519,1.27,hist_gradient_boosting,1.78,Gallagher,Spurs,MID,5.2,20,1.0
-162,1.25,hist_gradient_boosting,1.78,Andrey Santos,Man Utd,MID,4.6,17,1.4
-406,1.25,hist_gradient_boosting,1.78,Kovačić,Man City,MID,5.3,10,0.6
-329,1.24,hist_gradient_boosting,1.78,Rodon,Leeds,DEF,4.2,10,0.4
-643,1.24,hist_gradient_boosting,1.78,Chilwell,Crystal Palace,DEF,4.3,14,1.2
-224,1.24,hist_gradient_boosting,1.78,Nketiah,Crystal Palace,FWD,5.3,19,0.4
-421,1.23,hist_gradient_boosting,1.78,Heaven,Man Utd,DEF,4.2,5,0.6
-585,1.23,hist_gradient_boosting,1.78,Herrington,Hull City,DEF,3.9,15,1.0
-480,1.22,hist_gradient_boosting,1.78,Gibbs-White,Nott'm Forest,MID,8.0,67,5.6
-649,1.22,hist_gradient_boosting,1.78,Maitland-Niles,Everton,DEF,4.4,28,0.4
-94,1.22,hist_gradient_boosting,1.78,Schade,Brentford,MID,5.8,56,2.0
-144,1.21,hist_gradient_boosting,1.78,Gusto,Chelsea,DEF,4.7,12,1.0
-20,1.21,hist_gradient_boosting,1.78,Dowman,Arsenal,MID,5.2,5,0.6
-110,1.19,hist_gradient_boosting,1.78,Rushworth,Coventry City,GK,4.4,38,2.4
-364,1.18,hist_gradient_boosting,1.78,Tsimikas,Liverpool,DEF,4.8,6,0.4
-614,1.18,hist_gradient_boosting,1.78,Hadjam,Brighton,DEF,4.5,11,0.4
-620,1.18,hist_gradient_boosting,1.78,Diouf,Brentford,DEF,4.4,11,1.0
-521,1.17,hist_gradient_boosting,1.78,Kulusevski,Spurs,MID,6.5,8,0.8
-306,1.15,hist_gradient_boosting,1.78,Greaves,Ipswich Town,DEF,3.8,7,0.6
-266,1.11,hist_gradient_boosting,1.78,Cairney,Fulham,MID,4.9,7,1.0
-357,1.1,hist_gradient_boosting,1.78,Frimpong,Liverpool,DEF,5.1,6,0.4
-469,1.1,hist_gradient_boosting,1.78,N.Williams,Nott'm Forest,DEF,4.8,45,2.2
-435,1.07,hist_gradient_boosting,1.78,Lacey,Man Utd,MID,4.9,5,0.4
-412,1.06,hist_gradient_boosting,1.78,Lammens,Man Utd,GK,4.7,29,1.6
-145,1.04,hist_gradient_boosting,1.78,Fofana,Chelsea,DEF,5.0,21,0.2
-552,1.02,hist_gradient_boosting,1.78,Brobbey,Sunderland,FWD,5.6,33,0.2
-359,1.0,hist_gradient_boosting,1.78,Gomez,Liverpool,DEF,4.9,10,1.4
-176,1.0,hist_gradient_boosting,1.78,Dasilva,Coventry City,DEF,4.0,32,0.4
-46,1.0,hist_gradient_boosting,1.78,Barkley,Aston Villa,MID,4.8,18,0.6
-514,0.99,hist_gradient_boosting,1.78,Tel,Spurs,MID,5.6,25,0.2
-506,0.97,hist_gradient_boosting,1.78,Udogie,Spurs,DEF,4.4,20,2.0
-593,0.97,hist_gradient_boosting,1.78,Dedić,Newcastle,DEF,4.3,30,0.2
-502,0.97,hist_gradient_boosting,1.78,Robertson,Spurs,DEF,4.3,57,3.8
-482,0.95,hist_gradient_boosting,1.78,Hudson-Odoi,Nott'm Forest,MID,5.7,6,0.4
-229,0.95,hist_gradient_boosting,1.78,Tarkowski,Everton,DEF,6.1,55,-0.2
-492,0.94,hist_gradient_boosting,1.78,Awoniyi,Coventry City,FWD,5.4,21,1.0
-570,0.92,hist_gradient_boosting,1.78,Palacios,Fulham,MID,5.2,24,1.0
-142,0.89,hist_gradient_boosting,1.78,James,Chelsea,DEF,5.2,3,0.0
-641,0.88,hist_gradient_boosting,1.78,Bard,Leeds,DEF,4.5,7,1.0
-327,0.88,hist_gradient_boosting,1.78,Bijol,Leeds,DEF,4.9,22,0.2
-568,0.86,hist_gradient_boosting,1.78,Barco,Chelsea,MID,5.3,9,1.0
-488,0.84,hist_gradient_boosting,1.78,I.Sangaré,Nott'm Forest,MID,4.6,9,0.4
-71,0.84,hist_gradient_boosting,1.78,Cook,Bournemouth,MID,4.8,21,0.4
-403,0.84,hist_gradient_boosting,1.78,Sávio,Spurs,MID,6.4,11,0.2
-371,0.83,hist_gradient_boosting,1.78,Gravenberch,Liverpool,MID,5.8,11,0.0
-447,0.81,hist_gradient_boosting,1.78,Botman,Newcastle,DEF,5.0,28,0.4
-87,0.79,hist_gradient_boosting,1.78,Ajer,Brentford,DEF,4.7,66,4.8
-11,0.79,hist_gradient_boosting,1.78,Mosquera,Arsenal,DEF,5.0,12,0.0
-240,0.77,hist_gradient_boosting,1.78,Iroegbunam,Hull City,MID,5.0,24,0.2
-612,0.77,hist_gradient_boosting,1.78,Methalie,Sunderland,DEF,4.5,1,0.2
-429,0.77,hist_gradient_boosting,1.78,Rashford,Man Utd,MID,6.8,15,0.8
-200,0.76,hist_gradient_boosting,1.78,Lacroix,Chelsea,DEF,5.8,24,0.0
-81,0.76,hist_gradient_boosting,1.78,Rodríguez,Bournemouth,FWD,6.0,8,0.4
-164,0.74,hist_gradient_boosting,1.78,Quenda,Chelsea,MID,5.2,10,0.4
-116,0.74,hist_gradient_boosting,1.78,Dunk,Brighton,DEF,4.5,42,0.2
-544,0.74,hist_gradient_boosting,1.78,Xhaka,Sunderland,MID,5.2,33,0.0
-253,0.73,hist_gradient_boosting,1.78,Andersen,Fulham,DEF,5.0,4,0.2
-632,0.71,hist_gradient_boosting,1.78,Ansah,Hull City,FWD,4.9,3,0.6
-84,0.7,hist_gradient_boosting,1.78,Collins,Brentford,DEF,5.4,11,0.0
-190,0.7,hist_gradient_boosting,1.78,Tchaouna,Coventry City,MID,5.2,6,0.0
-243,0.68,hist_gradient_boosting,1.78,Alcaraz,Everton,MID,4.7,6,0.4
-148,0.66,hist_gradient_boosting,1.78,Hato,Chelsea,DEF,4.4,25,0.0
-611,0.65,hist_gradient_boosting,1.78,Wan-Bissaka,Aston Villa,DEF,4.5,21,1.6
-264,0.64,hist_gradient_boosting,1.78,Bobb,Fulham,MID,5.4,41,1.2
-25,0.64,hist_gradient_boosting,1.78,Gyökeres,Arsenal,FWD,6.9,16,1.0
-195,0.63,hist_gradient_boosting,1.78,Simms,Coventry City,FWD,4.7,11,0.2
-446,0.63,hist_gradient_boosting,1.78,Schär,Newcastle,DEF,4.8,12,0.0
-595,0.62,hist_gradient_boosting,1.78,Gozo,Crystal Palace,MID,4.8,3,0.2
-535,0.61,hist_gradient_boosting,1.78,Alderete,Sunderland,DEF,4.8,1,0.0
-532,0.6,hist_gradient_boosting,1.78,Ballard,Sunderland,DEF,4.7,14,0.0
-646,0.58,hist_gradient_boosting,1.78,Fofana,Sunderland,MID,5.3,7,0.4
-100,0.58,hist_gradient_boosting,1.78,Carvalho,Brentford,MID,5.0,17,2.2
-652,0.58,hist_gradient_boosting,1.78,Azeez,Brighton,MID,5.5,1,0.2
-33,0.56,hist_gradient_boosting,1.78,Mings,Aston Villa,DEF,4.4,24,1.2
-462,0.56,hist_gradient_boosting,1.78,Steur,Newcastle,MID,4.6,14,0.2
-461,0.56,hist_gradient_boosting,1.78,Touré,Newcastle,MID,5.6,12,0.2
-259,0.56,hist_gradient_boosting,1.78,Diop,Ipswich Town,DEF,3.8,25,0.8
-310,0.54,hist_gradient_boosting,1.78,Matusiwa,Ipswich Town,MID,4.9,9,0.6
-574,0.52,hist_gradient_boosting,1.78,Hjertø-Dahl,Hull City,MID,4.7,4,0.6
-560,0.51,hist_gradient_boosting,1.78,Penders,Chelsea,GK,4.4,9,0.0
-131,0.5,hist_gradient_boosting,1.78,Baleba,Man Utd,MID,4.8,8,0.0
-165,0.49,hist_gradient_boosting,1.78,João Pedro,Chelsea,FWD,7.5,47,0.0
-370,0.48,hist_gradient_boosting,1.78,Chiesa,Liverpool,MID,5.3,1,0.0
-493,0.47,hist_gradient_boosting,1.78,Kalimuendo,Nott'm Forest,FWD,5.3,5,0.2
-90,0.47,hist_gradient_boosting,1.78,Hickey,Brentford,DEF,4.4,9,0.0
-645,0.47,hist_gradient_boosting,1.78,Mouzakitis,Hull City,MID,5.0,2,0.2
-62,0.47,hist_gradient_boosting,1.78,Diakité,Bournemouth,DEF,4.9,6,0.4
-126,0.46,hist_gradient_boosting,1.78,O'Riley,Brighton,MID,5.4,2,0.0
-419,0.46,hist_gradient_boosting,1.78,Martinez,Man Utd,DEF,4.8,10,0.2
-19,0.44,hist_gradient_boosting,1.78,Zubimendi,Arsenal,MID,5.2,7,0.0
-208,0.44,hist_gradient_boosting,1.78,Sarr,Crystal Palace,MID,6.2,2,0.0
-285,0.44,hist_gradient_boosting,1.78,McNair,Hull City,DEF,3.9,2,0.2
-564,0.44,hist_gradient_boosting,1.78,Scherpen,Ipswich Town,GK,4.3,7,0.0
-320,0.43,hist_gradient_boosting,1.78,Akpom,Ipswich Town,FWD,4.9,13,0.2
-478,0.43,hist_gradient_boosting,1.78,Netz,Nott'm Forest,DEF,4.4,6,0.4
-527,0.42,hist_gradient_boosting,1.78,Richarlison,Spurs,FWD,5.9,2,0.0
-543,0.41,hist_gradient_boosting,1.78,Diarra,Sunderland,MID,5.3,8,0.2
-340,0.41,hist_gradient_boosting,1.78,Gelhardt,Hull City,MID,5.0,13,0.0
-199,0.41,hist_gradient_boosting,1.78,Benitez,Crystal Palace,GK,4.4,13,0.0
-463,0.41,hist_gradient_boosting,1.78,Woltemade,Newcastle,FWD,5.9,4,0.0
-248,0.4,hist_gradient_boosting,1.78,Beto,Everton,FWD,5.4,2,0.0
-344,0.4,hist_gradient_boosting,1.78,Gruev,Leeds,MID,5.0,2,0.2
-140,0.39,hist_gradient_boosting,1.78,Sánchez,Chelsea,GK,4.9,2,0.0
-56,0.39,hist_gradient_boosting,1.78,Abraham,Aston Villa,FWD,5.5,4,0.0
-575,0.38,hist_gradient_boosting,1.78,Yirenkyi,Coventry City,MID,4.6,20,0.2
-637,0.38,hist_gradient_boosting,1.78,Vaz,Hull City,FWD,5.0,5,0.0
-160,0.38,hist_gradient_boosting,1.78,Garnacho,Aston Villa,MID,5.6,4,0.0
-523,0.37,hist_gradient_boosting,1.78,Moore,Spurs,MID,5.0,3,0.0
-287,0.36,hist_gradient_boosting,1.78,Millar,Hull City,MID,5.0,6,0.0
-29,0.36,hist_gradient_boosting,1.78,M.Bizot,Aston Villa,GK,4.5,1,0.0
-594,0.36,hist_gradient_boosting,1.78,David,Brighton,FWD,5.9,1,0.0
-2,0.35,hist_gradient_boosting,1.78,Arrizabalaga,Arsenal,GK,4.9,1,0.2
-636,0.34,hist_gradient_boosting,1.78,Ángel,Fulham,MID,5.0,1,0.2
-72,0.33,hist_gradient_boosting,1.78,Gannon-Doak,Bournemouth,MID,4.7,10,0.6
-550,0.33,hist_gradient_boosting,1.78,Jocelin.T,Sunderland,MID,4.9,2,0.2
-212,0.33,hist_gradient_boosting,1.78,Hughes,Crystal Palace,MID,4.2,5,0.2
-281,0.33,hist_gradient_boosting,1.78,Drameh,Hull City,DEF,4.0,2,0.0
-563,0.33,hist_gradient_boosting,1.78,Morita,Hull City,MID,4.9,5,0.0
-262,0.33,hist_gradient_boosting,1.78,Smith Rowe,Fulham,MID,5.2,3,0.0
-93,0.32,hist_gradient_boosting,1.78,Schuster,Brentford,DEF,4.3,22,0.0
-582,0.32,hist_gradient_boosting,1.78,Madjo,Aston Villa,FWD,5.3,15,2.8
-541,0.32,hist_gradient_boosting,1.78,Meunier,Sunderland,DEF,4.4,24,0.6
-577,0.32,hist_gradient_boosting,1.78,Tomiyasu,Crystal Palace,DEF,4.3,3,0.0
-439,0.31,hist_gradient_boosting,1.78,Šeško,Man Utd,FWD,6.8,8,0.0
-633,0.31,hist_gradient_boosting,1.78,Ahanor,Crystal Palace,DEF,4.5,3,0.0
-473,0.3,hist_gradient_boosting,1.78,Aina,Nott'm Forest,DEF,4.1,10,0.2
-668,0.3,hist_gradient_boosting,1.78,Tutierov,Sunderland,MID,4.6,3,0.2
-605,0.29,hist_gradient_boosting,1.78,Yalcouyé,Brighton,MID,4.3,25,0.0
-559,0.27,hist_gradient_boosting,1.78,Bamba,Newcastle,MID,4.7,6,0.6
-628,0.26,hist_gradient_boosting,1.78,Allan,Man City,MID,6.0,4,0.4
-378,0.26,hist_gradient_boosting,1.78,McConnell,Liverpool,MID,4.3,1,0.2
-308,0.25,hist_gradient_boosting,1.78,Furlong,Ipswich Town,DEF,3.9,2,0.2
-608,0.25,hist_gradient_boosting,1.78,Jebbison,Bournemouth,FWD,4.9,3,0.0
-651,0.24,hist_gradient_boosting,1.78,J.Angulo,Sunderland,FWD,4.4,1,0.0
-255,0.23,hist_gradient_boosting,1.78,J.Cuenca,Fulham,DEF,4.4,3,0.0
-309,0.23,hist_gradient_boosting,1.78,Núñez,Ipswich Town,MID,4.7,7,0.2
-662,0.22,hist_gradient_boosting,1.78,Nicoll-Jazuli,Chelsea,MID,4.5,1,0.0
-303,0.22,hist_gradient_boosting,1.78,Kipré,Ipswich Town,DEF,3.8,1,0.2
-547,0.21,hist_gradient_boosting,1.78,Mundle,Sunderland,MID,4.8,1,0.0
-135,0.21,hist_gradient_boosting,1.78,Yohanna,Brighton,MID,4.7,1,0.0
-179,0.21,hist_gradient_boosting,1.78,Latibeaudiere,Coventry City,DEF,3.9,1,0.0
-648,0.2,hist_gradient_boosting,1.78,Bahoya,Leeds,MID,4.8,3,0.0
-21,0.2,hist_gradient_boosting,1.78,Nørgaard,Everton,MID,4.8,1,0.2
-578,0.2,hist_gradient_boosting,1.78,Mudryk,Spurs,MID,5.2,1,0.0
-596,0.19,hist_gradient_boosting,1.78,Ruggeri,Aston Villa,DEF,4.3,6,0.0
-626,0.19,hist_gradient_boosting,1.78,Zepa,Fulham,MID,4.4,1,0.2
-76,0.17,hist_gradient_boosting,1.78,Tóth.A,Bournemouth,MID,4.8,2,0.0
-147,0.17,hist_gradient_boosting,1.78,Tosin,Spurs,DEF,4.3,3,0.0
-177,0.17,hist_gradient_boosting,1.78,Kesler-Hayden,Coventry City,DEF,3.9,1,0.0
-35,0.16,hist_gradient_boosting,1.78,Bogarde,Aston Villa,MID,4.8,1,0.0
-508,0.16,hist_gradient_boosting,1.78,Davies,Spurs,DEF,3.9,8,0.0
-487,0.15,hist_gradient_boosting,1.78,Dominguez,Nott'm Forest,MID,4.7,4,0.0
-51,0.15,hist_gradient_boosting,1.78,George Hemmings,Aston Villa,MID,4.2,10,0.0
-396,0.15,hist_gradient_boosting,1.78,Vitor Reis,Man City,DEF,4.4,1,0.0
-321,0.13,hist_gradient_boosting,1.78,Walle Egeli,Ipswich Town,FWD,4.3,2,0.0
-206,0.1,hist_gradient_boosting,1.78,Chadi Riad,Crystal Palace,DEF,4.3,1,0.0
-182,0.08,hist_gradient_boosting,1.78,Amenda,Coventry City,DEF,3.8,4,0.0
-89,0.08,hist_gradient_boosting,1.78,Henry,Brentford,DEF,4.3,1,0.0
-573,0.07,hist_gradient_boosting,1.78,Sanchez,Bournemouth,DEF,4.3,1,0.0
-66,0.05,hist_gradient_boosting,1.78,Soler,Bournemouth,DEF,4.0,1,0.0
-622,0.05,hist_gradient_boosting,1.78,Braithwaite,Man City,DEF,3.9,1,0.0
-395,0.05,hist_gradient_boosting,1.78,Lewis,Man City,DEF,4.3,2,0.0
-621,0.01,hist_gradient_boosting,1.78,McAidoo,Man City,MID,4.3,2,0.0
-556,0.01,hist_gradient_boosting,1.78,Targett,Hull City,DEF,3.8,1,0.0
-323,-0.01,hist_gradient_boosting,1.78,McAteer,Ipswich Town,MID,4.2,3,0.0
-175,-0.84,hist_gradient_boosting,1.78,van Ewijk,Coventry City,DEF,3.8,29,1.8
-12,-0.85,hist_gradient_boosting,1.78,Saka,Arsenal,MID,9.4,37,0.0
+426,12.96,hist_gradient_boosting,1.81,B.Fernandes,Man Utd,MID,11.7,86,6.8
+453,12.36,hist_gradient_boosting,1.81,Barnes,Newcastle,MID,6.5,98,9.4
+127,11.96,hist_gradient_boosting,1.81,Gomez,Brighton,MID,5.0,89,6.3
+411,11.26,hist_gradient_boosting,1.81,Haaland,Man City,FWD,15.9,114,8.4
+124,9.58,hist_gradient_boosting,1.81,Groß,Brighton,MID,6.4,100,5.0
+52,9.16,hist_gradient_boosting,1.81,Alysson,Aston Villa,MID,5.0,73,8.4
+346,8.69,hist_gradient_boosting,1.81,Calvert-Lewin,Leeds,FWD,6.5,83,7.0
+115,7.38,hist_gradient_boosting,1.81,De Cuyper,Brighton,DEF,5.8,105,5.0
+60,6.86,hist_gradient_boosting,1.81,Hill,Bournemouth,DEF,5.9,82,5.2
+53,6.68,hist_gradient_boosting,1.81,Manzambi,Aston Villa,MID,6.2,75,6.8
+449,6.37,hist_gradient_boosting,1.81,Hall,Newcastle,DEF,5.2,78,6.2
+566,6.32,hist_gradient_boosting,1.81,Silva,Bournemouth,DEF,5.3,74,5.2
+155,5.94,hist_gradient_boosting,1.81,Enzo,Man City,MID,6.8,54,6.0
+239,5.67,hist_gradient_boosting,1.81,Garner,Everton,MID,6.0,49,4.0
+366,5.66,hist_gradient_boosting,1.81,Wirtz,Liverpool,MID,8.1,88,7.0
+385,5.52,hist_gradient_boosting,1.81,Trafford,Leeds,GK,5.2,83,5.4
+534,5.29,hist_gradient_boosting,1.81,Hume,Sunderland,DEF,4.1,62,6.0
+334,5.14,hist_gradient_boosting,1.81,Muharemović,Leeds,DEF,5.4,85,5.4
+13,4.99,hist_gradient_boosting,1.81,Rice,Arsenal,MID,7.4,67,2.8
+647,4.93,hist_gradient_boosting,1.81,Osorio,Crystal Palace,MID,5.4,41,6.6
+480,4.92,hist_gradient_boosting,1.81,Gibbs-White,Nott'm Forest,MID,8.0,69,5.6
+504,4.9,hist_gradient_boosting,1.81,Vuskovic,Brighton,DEF,5.6,95,4.2
+597,4.76,hist_gradient_boosting,1.81,Suzuki,Aston Villa,GK,5.1,55,3.6
+567,4.75,hist_gradient_boosting,1.81,Horníček,Newcastle,GK,5.0,54,4.6
+598,4.58,hist_gradient_boosting,1.81,Elvedi,Leeds,DEF,4.5,58,5.6
+515,4.57,hist_gradient_boosting,1.81,Maddison,Spurs,MID,6.2,45,5.8
+368,4.55,hist_gradient_boosting,1.81,Szoboszlai,Liverpool,MID,6.9,57,4.7
+481,4.52,hist_gradient_boosting,1.81,Anderson,Man City,MID,6.2,58,3.8
+109,4.47,hist_gradient_boosting,1.81,Verbruggen,Brighton,GK,5.0,90,5.5
+95,4.44,hist_gradient_boosting,1.81,O.Dango,Brentford,MID,6.3,68,7.0
+367,4.31,hist_gradient_boosting,1.81,Gakpo,Liverpool,MID,7.0,58,3.0
+45,4.31,hist_gradient_boosting,1.81,McGinn,Aston Villa,MID,5.3,58,2.6
+26,4.31,hist_gradient_boosting,1.81,Havertz,Arsenal,FWD,7.4,65,5.0
+210,4.13,hist_gradient_boosting,1.81,Wharton,Crystal Palace,MID,5.3,49,3.8
+4,4.09,hist_gradient_boosting,1.81,Gabriel,Arsenal,DEF,8.3,85,3.6
+418,4.08,hist_gradient_boosting,1.81,Maguire,Man Utd,DEF,4.5,25,1.5
+533,4.08,hist_gradient_boosting,1.81,Mukiele,Sunderland,DEF,5.3,60,4.6
+445,4.05,hist_gradient_boosting,1.81,Thiaw,Newcastle,DEF,4.9,50,5.0
+86,3.99,hist_gradient_boosting,1.81,Lewis-Potter,Brentford,MID,5.7,73,5.7
+502,3.99,hist_gradient_boosting,1.81,Robertson,Spurs,DEF,4.3,59,4.0
+238,3.95,hist_gradient_boosting,1.81,Grealish,Everton,MID,6.5,20,1.7
+279,3.89,hist_gradient_boosting,1.81,Ajayi,Hull City,DEF,4.2,73,5.2
+581,3.89,hist_gradient_boosting,1.81,Diomande,Nott'm Forest,DEF,5.3,24,2.8
+388,3.86,hist_gradient_boosting,1.81,Guéhi,Man City,DEF,5.9,55,3.2
+459,3.85,hist_gradient_boosting,1.81,L.Miley,Newcastle,MID,5.5,32,2.8
+586,3.82,hist_gradient_boosting,1.81,Mendy,Hull City,DEF,4.1,64,5.0
+156,3.78,hist_gradient_boosting,1.81,Neto,Chelsea,MID,6.6,73,6.2
+32,3.78,hist_gradient_boosting,1.81,Cash,Aston Villa,DEF,4.3,30,2.4
+332,3.78,hist_gradient_boosting,1.81,Justin,Leeds,DEF,4.6,74,3.8
+627,3.77,hist_gradient_boosting,1.81,Barcola,Liverpool,MID,8.0,42,2.8
+384,3.75,hist_gradient_boosting,1.81,Donnarumma,Man City,GK,5.4,49,2.8
+214,3.73,hist_gradient_boosting,1.81,Kamada,Crystal Palace,MID,5.0,52,2.8
+236,3.7,hist_gradient_boosting,1.81,Dewsbury-Hall,Everton,MID,6.7,73,3.8
+73,3.61,hist_gradient_boosting,1.81,Adams,Bournemouth,MID,5.0,47,3.6
+40,3.61,hist_gradient_boosting,1.81,Rogers,Chelsea,MID,8.0,76,3.8
+96,3.6,hist_gradient_boosting,1.81,Damsgaard,Brentford,MID,5.2,33,2.3
+223,3.58,hist_gradient_boosting,1.81,Mateta,Crystal Palace,FWD,6.4,38,7.0
+1,3.55,hist_gradient_boosting,1.81,Raya,Arsenal,GK,6.2,72,2.2
+428,3.53,hist_gradient_boosting,1.81,Cunha,Man Utd,MID,7.7,63,3.0
+188,3.52,hist_gradient_boosting,1.81,Torp,Coventry City,MID,5.2,33,3.8
+400,3.5,hist_gradient_boosting,1.81,Doku,Man City,MID,7.4,44,3.4
+260,3.47,hist_gradient_boosting,1.81,Wilson,Leeds,MID,6.1,27,2.2
+41,3.45,hist_gradient_boosting,1.81,Buendía,Aston Villa,MID,5.7,43,2.6
+613,3.45,hist_gradient_boosting,1.81,Ahoka,Sunderland,MID,4.4,28,3.6
+201,3.44,hist_gradient_boosting,1.81,Muñoz,Nott'm Forest,DEF,5.2,36,3.8
+483,3.42,hist_gradient_boosting,1.81,Ndoye,Nott'm Forest,MID,5.4,52,4.4
+185,3.42,hist_gradient_boosting,1.81,Sakamoto,Coventry City,MID,4.8,38,3.4
+79,3.4,hist_gradient_boosting,1.81,Evanilson,Bournemouth,FWD,6.8,82,3.0
+377,3.4,hist_gradient_boosting,1.81,Munoz,Liverpool,MID,6.4,44,2.8
+166,3.4,hist_gradient_boosting,1.81,N.Jackson,Aston Villa,FWD,7.1,83,5.4
+630,3.39,hist_gradient_boosting,1.81,Harwood-Bellis,Aston Villa,DEF,4.5,22,3.0
+328,3.38,hist_gradient_boosting,1.81,Struijk,Brighton,DEF,4.9,26,3.5
+230,3.37,hist_gradient_boosting,1.81,Branthwaite,Everton,DEF,5.5,64,3.5
+85,3.37,hist_gradient_boosting,1.81,Van den Berg,Brentford,DEF,4.9,39,4.2
+91,3.36,hist_gradient_boosting,1.81,Pinnock,Coventry City,DEF,4.5,43,2.4
+34,3.35,hist_gradient_boosting,1.81,Pau,Aston Villa,DEF,4.4,32,3.0
+70,3.34,hist_gradient_boosting,1.81,Kluivert,Bournemouth,MID,5.9,52,2.4
+557,3.34,hist_gradient_boosting,1.81,Tzolis,Arsenal,MID,6.0,40,3.4
+362,3.34,hist_gradient_boosting,1.81,Jacquet,Liverpool,DEF,5.3,70,4.3
+331,3.31,hist_gradient_boosting,1.81,Gudmundsson,Leeds,DEF,4.5,56,5.4
+15,3.29,hist_gradient_boosting,1.81,Ødegaard,Arsenal,MID,6.8,77,4.4
+16,3.28,hist_gradient_boosting,1.81,Madueke,Arsenal,MID,6.2,41,2.2
+167,3.28,hist_gradient_boosting,1.81,Delap,Nott'm Forest,FWD,5.3,55,4.8
+159,3.27,hist_gradient_boosting,1.81,Caicedo,Chelsea,MID,5.3,43,5.6
+452,3.25,hist_gradient_boosting,1.81,Bruno G.,Arsenal,MID,6.7,48,3.6
+591,3.25,hist_gradient_boosting,1.81,Enciso,Ipswich Town,MID,5.5,53,2.6
+330,3.24,hist_gradient_boosting,1.81,Bogle,Leeds,DEF,4.9,82,4.0
+558,3.22,hist_gradient_boosting,1.81,Schlager,Nott'm Forest,MID,4.9,52,4.0
+631,3.22,hist_gradient_boosting,1.81,Mbaye,Aston Villa,MID,6.0,27,3.2
+489,3.2,hist_gradient_boosting,1.81,Yates,Nott'm Forest,MID,4.3,19,3.0
+503,3.18,hist_gradient_boosting,1.81,Van de Ven,Spurs,DEF,5.0,44,2.6
+501,3.14,hist_gradient_boosting,1.81,Danso,Sunderland,DEF,5.0,21,4.0
+397,3.08,hist_gradient_boosting,1.81,Semenyo,Man City,MID,8.1,43,1.2
+138,3.08,hist_gradient_boosting,1.81,Kostoulas,Brighton,FWD,5.4,61,2.3
+379,3.07,hist_gradient_boosting,1.81,Isak,Liverpool,FWD,9.2,76,2.5
+457,3.06,hist_gradient_boosting,1.81,J.Murphy,Newcastle,MID,5.9,41,3.8
+472,3.06,hist_gradient_boosting,1.81,Murillo,Nott'm Forest,DEF,5.5,53,3.6
+36,3.06,hist_gradient_boosting,1.81,Maatsen,Aston Villa,DEF,4.4,37,3.8
+154,3.05,hist_gradient_boosting,1.81,Palmer,Chelsea,MID,9.5,66,3.4
+64,3.04,hist_gradient_boosting,1.81,Smith,Bournemouth,DEF,4.5,45,3.2
+261,3.02,hist_gradient_boosting,1.81,Iwobi,Fulham,MID,5.4,51,2.0
+634,3.02,hist_gradient_boosting,1.81,Fernandez-Pardo,Newcastle,FWD,5.8,29,4.2
+61,3.0,hist_gradient_boosting,1.81,Truffert,Bournemouth,DEF,5.4,48,1.8
+88,2.99,hist_gradient_boosting,1.81,Kayode,Brentford,DEF,4.5,59,4.2
+98,2.96,hist_gradient_boosting,1.81,Janelt,Brentford,MID,5.0,59,3.7
+10,2.96,hist_gradient_boosting,1.81,White,Arsenal,DEF,5.2,60,3.6
+417,2.93,hist_gradient_boosting,1.81,Dalot,Man Utd,DEF,4.6,26,1.7
+211,2.92,hist_gradient_boosting,1.81,Yeremy,Crystal Palace,MID,5.5,63,4.6
+454,2.89,hist_gradient_boosting,1.81,Elanga,Newcastle,MID,6.0,35,2.4
+249,2.88,hist_gradient_boosting,1.81,Barry,Everton,FWD,5.7,76,3.5
+161,2.87,hist_gradient_boosting,1.81,Lavia,Chelsea,MID,5.0,39,3.0
+390,2.86,hist_gradient_boosting,1.81,Rúben,Man City,DEF,5.4,39,1.8
+522,2.85,hist_gradient_boosting,1.81,Gray,Spurs,MID,4.8,37,2.4
+345,2.84,hist_gradient_boosting,1.81,Tanaka,Leeds,MID,4.9,41,2.4
+106,2.83,hist_gradient_boosting,1.81,Thiago,Brentford,FWD,7.8,46,2.7
+429,2.82,hist_gradient_boosting,1.81,Rashford,Man Utd,MID,6.8,19,1.3
+173,2.81,hist_gradient_boosting,1.81,Thomas,Coventry City,DEF,3.9,50,3.0
+5,2.81,hist_gradient_boosting,1.81,J.Timber,Arsenal,DEF,6.5,25,2.0
+391,2.8,hist_gradient_boosting,1.81,Gvardiol,Man City,DEF,5.5,66,4.2
+280,2.8,hist_gradient_boosting,1.81,Coyle,Hull City,DEF,4.0,41,2.7
+565,2.76,hist_gradient_boosting,1.81,M.Sangaré,Brentford,MID,5.2,47,2.5
+271,2.74,hist_gradient_boosting,1.81,Muniz,Fulham,FWD,5.3,44,4.6
+105,2.74,hist_gradient_boosting,1.81,Anthony,Brentford,MID,5.9,56,4.8
+151,2.74,hist_gradient_boosting,1.81,Acheampong,Chelsea,DEF,4.5,40,3.0
+474,2.73,hist_gradient_boosting,1.81,Jair Cunha,Nott'm Forest,DEF,4.4,40,2.8
+244,2.72,hist_gradient_boosting,1.81,Armstrong,Everton,MID,5.0,40,2.0
+512,2.72,hist_gradient_boosting,1.81,Kudus,Spurs,MID,6.4,50,4.0
+6,2.72,hist_gradient_boosting,1.81,Saliba,Arsenal,DEF,5.9,5,1.0
+69,2.72,hist_gradient_boosting,1.81,Scott,Bournemouth,MID,5.9,41,2.2
+277,2.71,hist_gradient_boosting,1.81,Egan,Hull City,DEF,3.9,53,2.5
+28,2.69,hist_gradient_boosting,1.81,Martinez,Chelsea,GK,4.9,33,2.4
+571,2.68,hist_gradient_boosting,1.81,Florentino,Ipswich Town,MID,4.8,38,3.4
+113,2.67,hist_gradient_boosting,1.81,F.Kadıoğlu,Brighton,DEF,4.3,55,4.3
+488,2.67,hist_gradient_boosting,1.81,I.Sangaré,Nott'm Forest,MID,4.6,18,2.2
+68,2.66,hist_gradient_boosting,1.81,Tavernier,Bournemouth,MID,6.8,84,3.6
+315,2.65,hist_gradient_boosting,1.81,Fatawu,Ipswich Town,MID,5.3,27,1.8
+448,2.65,hist_gradient_boosting,1.81,Burn,Newcastle,DEF,4.8,36,4.2
+338,2.65,hist_gradient_boosting,1.81,Ampadu,Leeds,MID,5.3,57,3.8
+579,2.64,hist_gradient_boosting,1.81,Araujo,Liverpool,DEF,5.5,64,3.3
+431,2.64,hist_gradient_boosting,1.81,Amad,Man Utd,MID,5.7,13,0.7
+257,2.63,hist_gradient_boosting,1.81,Bassey,Fulham,DEF,4.5,45,1.6
+119,2.63,hist_gradient_boosting,1.81,Costinha,Brighton,DEF,4.5,31,2.0
+393,2.62,hist_gradient_boosting,1.81,Khusanov,Man City,DEF,5.3,34,2.8
+149,2.59,hist_gradient_boosting,1.81,Colwill,Chelsea,DEF,4.8,38,3.6
+43,2.58,hist_gradient_boosting,1.81,Tielemans,Man Utd,MID,5.6,47,2.7
+569,2.58,hist_gradient_boosting,1.81,Gonzalo,Fulham,FWD,5.6,29,0.8
+300,2.56,hist_gradient_boosting,1.81,Walton,Ipswich Town,GK,4.4,22,1.4
+57,2.53,hist_gradient_boosting,1.81,Petrović,Bournemouth,GK,4.5,49,2.6
+339,2.53,hist_gradient_boosting,1.81,Longstaff,Leeds,MID,4.8,35,5.4
+226,2.51,hist_gradient_boosting,1.81,Pickford,Everton,GK,5.5,48,1.5
+136,2.51,hist_gradient_boosting,1.81,Welbeck,Chelsea,FWD,5.7,17,1.4
+639,2.48,hist_gradient_boosting,1.81,Andrés,Brighton,MID,5.5,36,2.7
+491,2.48,hist_gradient_boosting,1.81,Igor Jesus,Nott'm Forest,FWD,5.6,24,2.2
+246,2.48,hist_gradient_boosting,1.81,Röhl,Everton,MID,4.9,28,2.2
+54,2.47,hist_gradient_boosting,1.81,Gomes,Aston Villa,MID,5.5,38,5.0
+650,2.47,hist_gradient_boosting,1.81,Affengruber,Fulham,DEF,4.3,44,1.6
+162,2.46,hist_gradient_boosting,1.81,Andrey Santos,Man Utd,MID,4.6,18,1.3
+289,2.46,hist_gradient_boosting,1.81,Crooks,Hull City,MID,4.3,22,2.7
+499,2.44,hist_gradient_boosting,1.81,Pedro Porro,Spurs,DEF,5.3,31,0.8
+583,2.44,hist_gradient_boosting,1.81,Chavarria,Chelsea,DEF,4.9,24,2.0
+656,2.42,hist_gradient_boosting,1.81,Mfuni,Coventry City,DEF,4.0,38,3.2
+401,2.42,hist_gradient_boosting,1.81,Marmoush,Spurs,FWD,7.0,35,2.0
+405,2.41,hist_gradient_boosting,1.81,N.Gonzalez,Newcastle,MID,5.5,32,1.6
+67,2.39,hist_gradient_boosting,1.81,Rayan,Bournemouth,MID,6.3,43,2.0
+456,2.38,hist_gradient_boosting,1.81,J.Ramsey,Newcastle,MID,4.8,24,3.4
+412,2.38,hist_gradient_boosting,1.81,Lammens,Man Utd,GK,4.7,31,1.7
+112,2.35,hist_gradient_boosting,1.81,Van Hecke,Spurs,DEF,5.2,75,2.4
+245,2.35,hist_gradient_boosting,1.81,Dibling,Everton,MID,5.3,19,2.3
+350,2.35,hist_gradient_boosting,1.81,A.Becker,Liverpool,GK,5.5,66,4.0
+387,2.35,hist_gradient_boosting,1.81,O'Reilly,Man City,DEF,6.1,31,2.8
+250,2.34,hist_gradient_boosting,1.81,Leno,Fulham,GK,4.5,54,2.6
+427,2.34,hist_gradient_boosting,1.81,Mbeumo,Man Utd,MID,7.5,62,2.7
+123,2.34,hist_gradient_boosting,1.81,Hinshelwood,Brighton,MID,5.8,34,1.5
+398,2.31,hist_gradient_boosting,1.81,Foden,Man City,MID,6.7,26,0.6
+237,2.3,hist_gradient_boosting,1.81,Ndiaye,Man City,MID,5.6,56,3.4
+265,2.29,hist_gradient_boosting,1.81,Berge,Fulham,MID,4.8,39,2.0
+616,2.29,hist_gradient_boosting,1.81,Bouaddi,Man City,MID,5.5,20,2.6
+399,2.27,hist_gradient_boosting,1.81,Cherki,Man City,MID,7.4,60,1.0
+114,2.26,hist_gradient_boosting,1.81,Boscagli,Brighton,DEF,4.5,62,3.0
+94,2.25,hist_gradient_boosting,1.81,Schade,Brentford,MID,5.8,57,1.8
+570,2.24,hist_gradient_boosting,1.81,Palacios,Fulham,MID,5.2,24,0.8
+455,2.24,hist_gradient_boosting,1.81,Tonali,Spurs,MID,5.2,44,2.0
+157,2.23,hist_gradient_boosting,1.81,Estêvão,Chelsea,MID,6.3,32,4.0
+545,2.23,hist_gradient_boosting,1.81,Sadiki,Sunderland,MID,4.7,39,2.2
+100,2.23,hist_gradient_boosting,1.81,Carvalho,Brentford,MID,5.0,17,1.8
+77,2.23,hist_gradient_boosting,1.81,Adli,Bournemouth,MID,4.8,19,1.6
+8,2.23,hist_gradient_boosting,1.81,Calafiori,Arsenal,DEF,5.5,65,1.4
+87,2.23,hist_gradient_boosting,1.81,Ajer,Brentford,DEF,4.7,68,4.3
+389,2.22,hist_gradient_boosting,1.81,Matheus N.,Man City,DEF,5.9,35,2.6
+357,2.21,hist_gradient_boosting,1.81,Frimpong,Liverpool,DEF,5.1,7,0.5
+263,2.19,hist_gradient_boosting,1.81,Kevin,Fulham,MID,5.1,10,1.0
+572,2.18,hist_gradient_boosting,1.81,Tzolakis,Hull City,GK,4.7,84,5.8
+549,2.18,hist_gradient_boosting,1.81,Talbi,Sunderland,MID,5.2,17,1.6
+469,2.17,hist_gradient_boosting,1.81,N.Williams,Nott'm Forest,DEF,4.8,46,2.2
+467,2.17,hist_gradient_boosting,1.81,Sels,Nott'm Forest,GK,4.9,38,2.6
+440,2.15,hist_gradient_boosting,1.81,Zirkzee,Man Utd,FWD,5.3,18,1.5
+356,2.13,hist_gradient_boosting,1.81,Virgil,Liverpool,DEF,6.4,56,2.2
+14,2.13,hist_gradient_boosting,1.81,Eze,Arsenal,MID,6.2,35,3.2
+460,2.12,hist_gradient_boosting,1.81,Willock,Newcastle,MID,5.0,47,2.4
+335,2.11,hist_gradient_boosting,1.81,Stach,Leeds,MID,5.9,38,0.8
+152,2.1,hist_gradient_boosting,1.81,Palestra,Chelsea,DEF,5.2,18,1.6
+642,2.1,hist_gradient_boosting,1.81,Thomas,Hull City,MID,5.5,29,2.7
+589,2.09,hist_gradient_boosting,1.81,Gourna-Douath,Hull City,MID,4.9,26,3.5
+295,2.09,hist_gradient_boosting,1.81,McBurnie,Hull City,FWD,5.5,73,5.8
+316,2.09,hist_gradient_boosting,1.81,Emersonn,Ipswich Town,FWD,5.3,45,2.0
+516,2.07,hist_gradient_boosting,1.81,Bentancur,Spurs,MID,5.4,21,1.4
+358,2.07,hist_gradient_boosting,1.81,Kerkez,Liverpool,DEF,5.2,44,3.2
+286,2.06,hist_gradient_boosting,1.81,Belloumi,Hull City,MID,5.0,70,3.7
+232,2.05,hist_gradient_boosting,1.81,O'Brien,Everton,DEF,4.8,30,2.8
+233,2.04,hist_gradient_boosting,1.81,Mykolenko,Everton,DEF,4.5,50,1.3
+496,2.04,hist_gradient_boosting,1.81,Kinsky,Spurs,GK,4.5,61,2.8
+194,2.04,hist_gradient_boosting,1.81,Thomas-Asante,Coventry City,FWD,5.0,47,4.0
+548,2.04,hist_gradient_boosting,1.81,Rigg,Sunderland,MID,4.7,18,2.0
+375,2.04,hist_gradient_boosting,1.81,Nyoni,Liverpool,MID,4.8,20,2.0
+203,2.03,hist_gradient_boosting,1.81,Canvot,Crystal Palace,DEF,4.7,23,1.4
+529,2.02,hist_gradient_boosting,1.81,Roefs,Sunderland,GK,4.8,58,2.8
+526,2.02,hist_gradient_boosting,1.81,Solanke,Spurs,FWD,5.8,37,1.6
+153,2.02,hist_gradient_boosting,1.81,Disasi,Crystal Palace,DEF,4.4,25,2.8
+601,2.02,hist_gradient_boosting,1.81,Williams-Barnett,Spurs,MID,4.4,22,1.4
+9,2.01,hist_gradient_boosting,1.81,Hincapie,Arsenal,DEF,5.2,17,2.4
+47,2.0,hist_gradient_boosting,1.81,Kamara,Aston Villa,MID,4.9,49,2.4
+129,2.0,hist_gradient_boosting,1.81,Ayari,Brighton,MID,5.3,57,1.8
+198,1.99,hist_gradient_boosting,1.81,Henderson,Crystal Palace,GK,4.9,24,2.4
+282,1.97,hist_gradient_boosting,1.81,Giles,Hull City,DEF,4.0,49,3.0
+406,1.97,hist_gradient_boosting,1.81,Kovačić,Man City,MID,5.3,10,0.6
+643,1.97,hist_gradient_boosting,1.81,Chilwell,Crystal Palace,DEF,4.3,16,1.6
+304,1.95,hist_gradient_boosting,1.81,O'Shea,Ipswich Town,DEF,3.9,41,2.0
+247,1.94,hist_gradient_boosting,1.81,Hackney,Everton,MID,5.2,26,2.0
+618,1.94,hist_gradient_boosting,1.81,Goretzka,Aston Villa,MID,5.9,17,0.8
+592,1.94,hist_gradient_boosting,1.81,Ouattara,Ipswich Town,DEF,4.0,35,1.2
+536,1.93,hist_gradient_boosting,1.81,Reinildo,Sunderland,DEF,4.4,42,2.8
+432,1.92,hist_gradient_boosting,1.81,Mainoo,Man Utd,MID,5.5,44,2.3
+17,1.92,hist_gradient_boosting,1.81,Merino,Arsenal,MID,5.6,20,1.6
+416,1.89,hist_gradient_boosting,1.81,De Ligt,Man Utd,DEF,4.9,7,1.2
+580,1.88,hist_gradient_boosting,1.81,Charles,Fulham,MID,4.9,43,3.0
+267,1.87,hist_gradient_boosting,1.81,Lukić,Ipswich Town,MID,4.9,26,1.4
+584,1.86,hist_gradient_boosting,1.81,Hamer,Coventry City,MID,5.2,18,2.2
+110,1.86,hist_gradient_boosting,1.81,Rushworth,Coventry City,GK,4.4,42,2.8
+229,1.86,hist_gradient_boosting,1.81,Tarkowski,Everton,DEF,6.1,58,0.3
+514,1.84,hist_gradient_boosting,1.81,Tel,Spurs,MID,5.6,26,0.4
+430,1.84,hist_gradient_boosting,1.81,Mount,Man Utd,MID,5.4,14,1.3
+372,1.83,hist_gradient_boosting,1.81,Mac Allister,Liverpool,MID,5.4,41,2.3
+640,1.82,hist_gradient_boosting,1.81,Flemming,Ipswich Town,FWD,5.4,22,1.2
+490,1.81,hist_gradient_boosting,1.81,Wood,Nott'm Forest,FWD,5.6,13,0.8
+207,1.81,hist_gradient_boosting,1.81,Mingueza,Crystal Palace,DEF,4.2,14,2.2
+655,1.79,hist_gradient_boosting,1.81,Gboho,Coventry City,MID,5.5,19,1.4
+336,1.79,hist_gradient_boosting,1.81,Okafor,Leeds,MID,5.6,49,1.2
+183,1.77,hist_gradient_boosting,1.81,Rudoni,Coventry City,MID,5.1,73,4.8
+258,1.76,hist_gradient_boosting,1.81,Castagne,Fulham,DEF,4.5,49,1.0
+290,1.76,hist_gradient_boosting,1.81,Slater,Hull City,MID,4.5,50,4.3
+97,1.74,hist_gradient_boosting,1.81,Jensen,Brentford,MID,5.4,23,1.5
+74,1.74,hist_gradient_boosting,1.81,Brooks,Bournemouth,MID,4.9,9,1.0
+423,1.74,hist_gradient_boosting,1.81,Shaw,Man Utd,DEF,4.2,22,1.7
+184,1.73,hist_gradient_boosting,1.81,Grimes,Coventry City,MID,4.7,26,1.2
+82,1.69,hist_gradient_boosting,1.81,Kelleher,Brentford,GK,5.0,63,4.7
+638,1.68,hist_gradient_boosting,1.81,Norton-Cuffy,Hull City,DEF,3.9,14,1.5
+125,1.68,hist_gradient_boosting,1.81,Georginio,Brighton,FWD,5.2,23,1.5
+520,1.67,hist_gradient_boosting,1.81,Bergvall,Spurs,MID,5.3,16,1.8
+343,1.65,hist_gradient_boosting,1.81,James,Leeds,MID,4.9,17,2.4
+46,1.64,hist_gradient_boosting,1.81,Barkley,Aston Villa,MID,4.8,19,0.6
+644,1.64,hist_gradient_boosting,1.81,Timber,Crystal Palace,MID,4.9,26,1.2
+213,1.63,hist_gradient_boosting,1.81,Lerma,Crystal Palace,MID,4.8,31,3.2
+552,1.62,hist_gradient_boosting,1.81,Brobbey,Sunderland,FWD,5.6,33,0.2
+78,1.61,hist_gradient_boosting,1.81,Kroupi.Jr,Bournemouth,MID,7.3,13,1.2
+415,1.6,hist_gradient_boosting,1.81,Dorgu,Man Utd,MID,5.7,28,1.2
+242,1.57,hist_gradient_boosting,1.81,George,Everton,MID,5.5,37,1.2
+420,1.57,hist_gradient_boosting,1.81,Yoro,Man Utd,DEF,4.8,12,-0.2
+256,1.55,hist_gradient_boosting,1.81,Tete,Fulham,DEF,4.4,25,3.4
+31,1.55,hist_gradient_boosting,1.81,Konsa,Arsenal,DEF,4.6,63,1.0
+37,1.55,hist_gradient_boosting,1.81,Lindelöf,Aston Villa,DEF,4.5,32,1.2
+646,1.54,hist_gradient_boosting,1.81,Fofana,Sunderland,MID,5.3,7,0.4
+313,1.54,hist_gradient_boosting,1.81,Clarke,Ipswich Town,MID,5.2,35,1.6
+347,1.53,hist_gradient_boosting,1.81,Nmecha,Leeds,FWD,5.2,21,1.6
+419,1.53,hist_gradient_boosting,1.81,Martinez,Man Utd,DEF,4.8,10,0.2
+458,1.52,hist_gradient_boosting,1.81,Joelinton,Newcastle,MID,5.4,18,2.4
+525,1.51,hist_gradient_boosting,1.81,Fernandes,Spurs,MID,5.5,34,1.2
+306,1.49,hist_gradient_boosting,1.81,Greaves,Ipswich Town,DEF,3.8,8,0.6
+359,1.49,hist_gradient_boosting,1.81,Gomez,Liverpool,DEF,4.9,11,1.3
+519,1.48,hist_gradient_boosting,1.81,Gallagher,Spurs,MID,5.2,20,0.4
+381,1.47,hist_gradient_boosting,1.81,Koumas,Liverpool,MID,4.9,14,0.8
+175,1.47,hist_gradient_boosting,1.81,van Ewijk,Coventry City,DEF,3.8,31,2.0
+231,1.45,hist_gradient_boosting,1.81,Keane,Everton,DEF,4.6,8,0.8
+101,1.42,hist_gradient_boosting,1.81,Henderson,Chelsea,MID,4.9,32,0.6
+551,1.4,hist_gradient_boosting,1.81,N.Angulo,Sunderland,MID,4.9,28,1.2
+482,1.39,hist_gradient_boosting,1.81,Hudson-Odoi,Nott'm Forest,MID,5.7,6,0.4
+562,1.39,hist_gradient_boosting,1.81,Maeda,Ipswich Town,MID,5.1,25,0.6
+465,1.39,hist_gradient_boosting,1.81,Osula,Newcastle,FWD,5.8,29,1.2
+585,1.39,hist_gradient_boosting,1.81,Herrington,Hull City,DEF,3.9,16,1.0
+576,1.38,hist_gradient_boosting,1.81,Stroud,Hull City,MID,4.8,24,1.3
+632,1.38,hist_gradient_boosting,1.81,Ansah,Hull City,FWD,4.9,10,1.7
+305,1.37,hist_gradient_boosting,1.81,Davis,Ipswich Town,DEF,3.9,42,2.6
+7,1.37,hist_gradient_boosting,1.81,Lewis-Skelly,Arsenal,MID,5.2,18,0.8
+147,1.37,hist_gradient_boosting,1.81,Tosin,Spurs,DEF,4.3,3,0.0
+337,1.36,hist_gradient_boosting,1.81,Aaronson,Leeds,MID,5.1,22,0.6
+222,1.36,hist_gradient_boosting,1.81,Strand Larsen,Crystal Palace,FWD,5.9,40,1.4
+75,1.35,hist_gradient_boosting,1.81,Christie,Bournemouth,MID,5.0,28,0.6
+268,1.34,hist_gradient_boosting,1.81,King,Fulham,MID,5.1,50,1.8
+186,1.34,hist_gradient_boosting,1.81,Mason-Clark,Coventry City,MID,5.2,13,0.6
+498,1.32,hist_gradient_boosting,1.81,Senesi,Spurs,DEF,5.6,14,0.2
+617,1.31,hist_gradient_boosting,1.81,Cho,Hull City,MID,5.0,19,1.2
+620,1.3,hist_gradient_boosting,1.81,Diouf,Brentford,DEF,4.4,12,1.0
+318,1.29,hist_gradient_boosting,1.81,Philogene,Ipswich Town,MID,5.3,11,0.4
+619,1.28,hist_gradient_boosting,1.81,Palacios,Ipswich Town,MID,4.9,34,0.8
+464,1.27,hist_gradient_boosting,1.81,Wissa,Newcastle,FWD,5.7,25,0.4
+626,1.25,hist_gradient_boosting,1.81,Zepa,Fulham,MID,4.4,2,0.4
+310,1.25,hist_gradient_boosting,1.81,Matusiwa,Ipswich Town,MID,4.9,11,1.0
+241,1.25,hist_gradient_boosting,1.81,McNeil,Crystal Palace,MID,5.2,18,1.6
+104,1.24,hist_gradient_boosting,1.81,Onyeka,Coventry City,MID,4.7,17,0.8
+614,1.24,hist_gradient_boosting,1.81,Hadjam,Brighton,DEF,4.5,11,0.3
+539,1.22,hist_gradient_boosting,1.81,O'Nien,Sunderland,DEF,3.9,49,4.6
+33,1.21,hist_gradient_boosting,1.81,Mings,Aston Villa,DEF,4.4,25,1.4
+176,1.21,hist_gradient_boosting,1.81,Dasilva,Coventry City,DEF,4.0,32,0.4
+635,1.2,hist_gradient_boosting,1.81,Larsson,Fulham,MID,5.0,17,1.6
+575,1.2,hist_gradient_boosting,1.81,Yirenkyi,Coventry City,MID,4.6,20,0.2
+599,1.19,hist_gradient_boosting,1.81,Cherif,Coventry City,FWD,5.0,25,1.2
+130,1.18,hist_gradient_boosting,1.81,Wieffer,Brighton,DEF,4.8,12,0.7
+641,1.17,hist_gradient_boosting,1.81,Bard,Leeds,DEF,4.5,8,1.0
+144,1.16,hist_gradient_boosting,1.81,Gusto,Chelsea,DEF,4.7,13,1.0
+122,1.16,hist_gradient_boosting,1.81,Minteh,Brighton,MID,5.8,10,1.5
+593,1.15,hist_gradient_boosting,1.81,Dedić,Newcastle,DEF,4.3,30,0.2
+165,1.15,hist_gradient_boosting,1.81,João Pedro,Chelsea,FWD,7.5,48,0.2
+369,1.13,hist_gradient_boosting,1.81,Ngumoha,Liverpool,MID,5.7,28,3.2
+543,1.12,hist_gradient_boosting,1.81,Diarra,Sunderland,MID,5.3,10,0.6
+116,1.11,hist_gradient_boosting,1.81,Dunk,Brighton,DEF,4.5,42,0.2
+20,1.1,hist_gradient_boosting,1.81,Dowman,Arsenal,MID,5.2,5,0.6
+435,1.1,hist_gradient_boosting,1.81,Lacey,Man Utd,MID,4.9,6,0.5
+202,1.1,hist_gradient_boosting,1.81,Richards,Crystal Palace,DEF,4.8,41,2.2
+553,1.09,hist_gradient_boosting,1.81,Isidor,Sunderland,FWD,5.3,42,4.2
+506,1.09,hist_gradient_boosting,1.81,Udogie,Spurs,DEF,4.4,21,1.0
+255,1.08,hist_gradient_boosting,1.81,J.Cuenca,Fulham,DEF,4.4,3,0.0
+329,1.08,hist_gradient_boosting,1.81,Rodon,Leeds,DEF,4.2,10,0.2
+588,1.07,hist_gradient_boosting,1.81,Khalaili,Crystal Palace,DEF,4.9,26,0.4
+521,1.05,hist_gradient_boosting,1.81,Kulusevski,Spurs,MID,6.5,9,1.0
+243,1.04,hist_gradient_boosting,1.81,Alcaraz,Everton,MID,4.7,6,0.3
+492,1.02,hist_gradient_boosting,1.81,Awoniyi,Coventry City,FWD,5.4,21,0.0
+364,1.01,hist_gradient_boosting,1.81,Tsimikas,Liverpool,DEF,4.8,6,0.3
+471,1.01,hist_gradient_boosting,1.81,Milenković,Nott'm Forest,DEF,5.4,21,1.2
+582,1.0,hist_gradient_boosting,1.81,Madjo,Aston Villa,FWD,5.3,15,2.6
+422,1.0,hist_gradient_boosting,1.81,Mazraoui,Man Utd,DEF,4.3,10,0.2
+649,0.98,hist_gradient_boosting,1.81,Maitland-Niles,Everton,DEF,4.3,28,0.3
+170,0.98,hist_gradient_boosting,1.81,Emegha,Chelsea,FWD,4.9,28,3.8
+266,0.98,hist_gradient_boosting,1.81,Cairney,Fulham,MID,4.9,8,1.0
+264,0.97,hist_gradient_boosting,1.81,Bobb,Fulham,MID,5.4,41,0.0
+102,0.95,hist_gradient_boosting,1.81,Yarmoliuk,Brentford,MID,4.6,25,1.5
+253,0.94,hist_gradient_boosting,1.81,Andersen,Fulham,DEF,5.0,4,0.2
+544,0.93,hist_gradient_boosting,1.81,Xhaka,Sunderland,MID,5.2,33,0.0
+542,0.93,hist_gradient_boosting,1.81,E.Le Fée,Sunderland,MID,5.6,50,0.2
+574,0.92,hist_gradient_boosting,1.81,Hjertø-Dahl,Hull City,MID,4.7,4,0.5
+269,0.91,hist_gradient_boosting,1.81,Sessegnon,Fulham,DEF,4.3,14,0.6
+84,0.87,hist_gradient_boosting,1.81,Collins,Brentford,DEF,5.4,11,0.0
+450,0.86,hist_gradient_boosting,1.81,Livramento,Newcastle,DEF,4.8,14,1.8
+240,0.82,hist_gradient_boosting,1.81,Iroegbunam,Hull City,MID,5.0,24,0.2
+327,0.81,hist_gradient_boosting,1.81,Bijol,Leeds,DEF,4.9,22,0.2
+108,0.79,hist_gradient_boosting,1.81,Wilson,Brentford,FWD,5.3,20,2.3
+568,0.79,hist_gradient_boosting,1.81,Barco,Chelsea,MID,5.3,9,1.0
+447,0.78,hist_gradient_boosting,1.81,Botman,Newcastle,DEF,5.0,29,0.4
+486,0.78,hist_gradient_boosting,1.81,McAtee,Nott'm Forest,MID,5.5,35,0.8
+71,0.77,hist_gradient_boosting,1.81,Cook,Bournemouth,MID,4.8,21,0.2
+11,0.75,hist_gradient_boosting,1.81,Mosquera,Arsenal,DEF,5.0,12,0.0
+224,0.75,hist_gradient_boosting,1.81,Nketiah,Crystal Palace,FWD,5.3,20,0.4
+259,0.73,hist_gradient_boosting,1.81,Diop,Ipswich Town,DEF,3.8,27,1.2
+371,0.73,hist_gradient_boosting,1.81,Gravenberch,Liverpool,MID,5.8,11,0.0
+303,0.73,hist_gradient_boosting,1.81,Kipré,Ipswich Town,DEF,3.8,1,0.2
+190,0.72,hist_gradient_boosting,1.81,Tchaouna,Coventry City,MID,5.2,6,0.0
+612,0.72,hist_gradient_boosting,1.81,Methalie,Sunderland,DEF,4.5,1,0.2
+403,0.7,hist_gradient_boosting,1.81,Sávio,Spurs,MID,6.4,11,0.0
+636,0.69,hist_gradient_boosting,1.81,Ángel,Fulham,MID,5.0,2,0.4
+421,0.68,hist_gradient_boosting,1.81,Heaven,Man Utd,DEF,4.2,5,0.5
+461,0.65,hist_gradient_boosting,1.81,Touré,Newcastle,MID,5.6,12,0.2
+493,0.62,hist_gradient_boosting,1.81,Kalimuendo,Nott'm Forest,FWD,5.3,5,0.2
+344,0.62,hist_gradient_boosting,1.81,Gruev,Leeds,MID,5.0,2,0.2
+652,0.61,hist_gradient_boosting,1.81,Azeez,Brighton,MID,5.5,1,0.2
+131,0.61,hist_gradient_boosting,1.81,Baleba,Man Utd,MID,4.8,8,0.0
+72,0.6,hist_gradient_boosting,1.81,Gannon-Doak,Bournemouth,MID,4.7,10,0.4
+478,0.59,hist_gradient_boosting,1.81,Netz,Nott'm Forest,DEF,4.4,8,0.6
+611,0.58,hist_gradient_boosting,1.81,Wan-Bissaka,Aston Villa,DEF,4.5,22,0.2
+559,0.56,hist_gradient_boosting,1.81,Bamba,Newcastle,MID,4.7,7,0.8
+541,0.55,hist_gradient_boosting,1.81,Meunier,Sunderland,DEF,4.4,25,-0.4
+145,0.52,hist_gradient_boosting,1.81,Fofana,Chelsea,DEF,5.0,21,-0.2
+340,0.51,hist_gradient_boosting,1.81,Gelhardt,Hull City,MID,5.0,14,0.2
+120,0.5,hist_gradient_boosting,1.81,Svoboda,Brighton,DEF,5.0,5,0.5
+320,0.5,hist_gradient_boosting,1.81,Akpom,Ipswich Town,FWD,4.9,14,0.4
+42,0.5,hist_gradient_boosting,1.81,Guessand,Crystal Palace,MID,5.3,8,1.0
+535,0.5,hist_gradient_boosting,1.81,Alderete,Sunderland,DEF,4.8,1,0.0
+532,0.49,hist_gradient_boosting,1.81,Ballard,Sunderland,DEF,4.7,14,0.0
+628,0.49,hist_gradient_boosting,1.81,Allan,Man City,MID,6.0,4,0.2
+439,0.47,hist_gradient_boosting,1.81,Šeško,Man Utd,FWD,6.8,8,0.0
+309,0.47,hist_gradient_boosting,1.81,Núñez,Ipswich Town,MID,4.7,8,0.4
+564,0.46,hist_gradient_boosting,1.81,Scherpen,Ipswich Town,GK,4.3,7,0.0
+446,0.45,hist_gradient_boosting,1.81,Schär,Newcastle,DEF,4.8,12,0.0
+142,0.45,hist_gradient_boosting,1.81,James,Chelsea,DEF,5.2,3,0.0
+370,0.44,hist_gradient_boosting,1.81,Chiesa,Liverpool,MID,5.3,1,0.0
+56,0.44,hist_gradient_boosting,1.81,Abraham,Aston Villa,FWD,5.5,4,0.0
+462,0.43,hist_gradient_boosting,1.81,Steur,Newcastle,MID,4.6,14,0.0
+637,0.43,hist_gradient_boosting,1.81,Vaz,Hull City,FWD,5.0,5,0.0
+287,0.43,hist_gradient_boosting,1.81,Millar,Hull City,MID,5.0,6,0.0
+645,0.43,hist_gradient_boosting,1.81,Mouzakitis,Hull City,MID,5.0,2,0.2
+126,0.42,hist_gradient_boosting,1.81,O'Riley,Brighton,MID,5.4,2,0.0
+90,0.42,hist_gradient_boosting,1.81,Hickey,Brentford,DEF,4.4,9,0.0
+25,0.42,hist_gradient_boosting,1.81,Gyökeres,Arsenal,FWD,6.9,16,1.0
+19,0.41,hist_gradient_boosting,1.81,Zubimendi,Arsenal,MID,5.2,8,0.2
+563,0.41,hist_gradient_boosting,1.81,Morita,Hull City,MID,4.9,5,0.0
+254,0.41,hist_gradient_boosting,1.81,Robinson,Fulham,DEF,4.3,40,1.4
+200,0.4,hist_gradient_boosting,1.81,Lacroix,Chelsea,DEF,5.8,24,0.0
+633,0.4,hist_gradient_boosting,1.81,Ahanor,Crystal Palace,DEF,4.5,3,0.0
+148,0.4,hist_gradient_boosting,1.81,Hato,Chelsea,DEF,4.4,25,0.0
+473,0.38,hist_gradient_boosting,1.81,Aina,Nott'm Forest,DEF,4.0,10,0.0
+209,0.37,hist_gradient_boosting,1.81,Johnson,Everton,MID,5.7,19,0.7
+577,0.37,hist_gradient_boosting,1.81,Tomiyasu,Crystal Palace,DEF,4.3,3,0.0
+594,0.37,hist_gradient_boosting,1.81,David,Brighton,FWD,5.9,1,0.0
+199,0.36,hist_gradient_boosting,1.81,Benitez,Crystal Palace,GK,4.4,13,0.0
+668,0.36,hist_gradient_boosting,1.81,Tutierov,Sunderland,MID,4.6,5,0.6
+212,0.35,hist_gradient_boosting,1.81,Hughes,Crystal Palace,MID,4.2,5,0.2
+160,0.35,hist_gradient_boosting,1.81,Garnacho,Aston Villa,MID,5.6,4,0.0
+93,0.35,hist_gradient_boosting,1.81,Schuster,Brentford,DEF,4.3,22,0.0
+550,0.35,hist_gradient_boosting,1.81,Jocelin.T,Sunderland,MID,4.9,3,0.4
+605,0.33,hist_gradient_boosting,1.81,Yalcouyé,Brighton,MID,4.2,25,0.0
+2,0.32,hist_gradient_boosting,1.81,Arrizabalaga,Arsenal,GK,4.9,1,0.0
+378,0.32,hist_gradient_boosting,1.81,McConnell,Liverpool,MID,4.3,2,0.3
+463,0.31,hist_gradient_boosting,1.81,Woltemade,Newcastle,FWD,5.9,4,0.0
+600,0.3,hist_gradient_boosting,1.81,Osman,Brighton,MID,4.9,6,0.5
+285,0.3,hist_gradient_boosting,1.81,McNair,Hull City,DEF,3.9,3,0.3
+396,0.29,hist_gradient_boosting,1.81,Vitor Reis,Man City,DEF,4.4,1,0.0
+308,0.29,hist_gradient_boosting,1.81,Furlong,Ipswich Town,DEF,3.9,2,0.0
+182,0.29,hist_gradient_boosting,1.81,Amenda,Coventry City,DEF,3.8,6,0.4
+622,0.28,hist_gradient_boosting,1.81,Braithwaite,Man City,DEF,3.9,1,0.0
+324,0.28,hist_gradient_boosting,1.81,Mehmeti,Ipswich Town,MID,4.7,1,0.2
+164,0.27,hist_gradient_boosting,1.81,Quenda,Chelsea,MID,5.2,10,0.2
+81,0.26,hist_gradient_boosting,1.81,Rodríguez,Bournemouth,FWD,6.0,8,0.4
+208,0.25,hist_gradient_boosting,1.81,Sarr,Crystal Palace,MID,6.1,2,0.0
+523,0.25,hist_gradient_boosting,1.81,Moore,Spurs,MID,5.0,3,0.0
+578,0.25,hist_gradient_boosting,1.81,Mudryk,Spurs,MID,5.2,1,0.0
+140,0.24,hist_gradient_boosting,1.81,Sánchez,Chelsea,GK,4.9,2,0.0
+195,0.24,hist_gradient_boosting,1.81,Simms,Coventry City,FWD,4.7,11,0.2
+51,0.24,hist_gradient_boosting,1.81,George Hemmings,Aston Villa,MID,4.2,10,0.0
+248,0.24,hist_gradient_boosting,1.81,Beto,Everton,FWD,5.4,2,0.0
+29,0.24,hist_gradient_boosting,1.81,M.Bizot,Aston Villa,GK,4.5,1,0.0
+62,0.23,hist_gradient_boosting,1.81,Diakité,Bournemouth,DEF,4.9,7,0.4
+83,0.23,hist_gradient_boosting,1.81,Valdimarsson,Brentford,GK,4.4,0,0.0
+179,0.23,hist_gradient_boosting,1.81,Latibeaudiere,Coventry City,DEF,3.9,1,0.0
+560,0.23,hist_gradient_boosting,1.81,Penders,Chelsea,GK,4.4,9,0.0
+177,0.23,hist_gradient_boosting,1.81,Kesler-Hayden,Coventry City,DEF,3.9,1,0.0
+527,0.22,hist_gradient_boosting,1.81,Richarlison,Spurs,FWD,5.9,2,0.0
+648,0.22,hist_gradient_boosting,1.81,Bahoya,Leeds,MID,4.8,4,0.2
+204,0.22,hist_gradient_boosting,1.81,Mitchell,Crystal Palace,DEF,4.2,36,0.4
+262,0.21,hist_gradient_boosting,1.81,Smith Rowe,Fulham,MID,5.2,3,0.0
+547,0.21,hist_gradient_boosting,1.81,Mundle,Sunderland,MID,4.8,1,0.0
+662,0.2,hist_gradient_boosting,1.81,Nicoll-Jazuli,Chelsea,MID,4.5,1,0.0
+608,0.19,hist_gradient_boosting,1.81,Jebbison,Bournemouth,FWD,4.9,3,0.0
+395,0.19,hist_gradient_boosting,1.81,Lewis,Man City,DEF,4.2,2,0.0
+89,0.18,hist_gradient_boosting,1.81,Henry,Brentford,DEF,4.3,1,0.0
+135,0.18,hist_gradient_boosting,1.81,Yohanna,Brighton,MID,4.7,1,0.0
+595,0.17,hist_gradient_boosting,1.81,Gozo,Crystal Palace,MID,4.8,3,0.2
+621,0.16,hist_gradient_boosting,1.81,McAidoo,Man City,MID,4.3,2,0.0
+35,0.16,hist_gradient_boosting,1.81,Bogarde,Aston Villa,MID,4.8,1,0.0
+487,0.16,hist_gradient_boosting,1.81,Dominguez,Nott'm Forest,MID,4.7,4,0.0
+596,0.14,hist_gradient_boosting,1.81,Ruggeri,Aston Villa,DEF,4.3,6,0.0
+281,0.13,hist_gradient_boosting,1.81,Drameh,Hull City,DEF,4.0,2,0.0
+651,0.13,hist_gradient_boosting,1.81,J.Angulo,Sunderland,FWD,4.4,2,0.2
+21,0.12,hist_gradient_boosting,1.81,Nørgaard,Everton,MID,4.8,1,0.2
+76,0.12,hist_gradient_boosting,1.81,Tóth.A,Bournemouth,MID,4.8,2,0.0
+206,0.11,hist_gradient_boosting,1.81,Chadi Riad,Crystal Palace,DEF,4.3,1,0.0
+66,0.11,hist_gradient_boosting,1.81,Soler,Bournemouth,DEF,4.0,1,0.0
+321,0.1,hist_gradient_boosting,1.81,Walle Egeli,Ipswich Town,FWD,4.3,2,0.0
+323,0.09,hist_gradient_boosting,1.81,McAteer,Ipswich Town,MID,4.2,3,0.0
+573,0.06,hist_gradient_boosting,1.81,Sanchez,Bournemouth,DEF,4.3,1,0.0
+508,0.04,hist_gradient_boosting,1.81,Davies,Spurs,DEF,3.9,8,0.0
+556,0.01,hist_gradient_boosting,1.81,Targett,Hull City,DEF,3.8,1,0.0
+12,-0.43,hist_gradient_boosting,1.81,Saka,Arsenal,MID,9.4,37,0.0
